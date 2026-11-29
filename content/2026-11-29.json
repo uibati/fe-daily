@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-29",
+  "items": [
+    {
+      "id": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.0",
+      "title": "v16.5.0-rc.0",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.0",
+      "source": "Next.js Releases",
+      "category": "Next.js",
+      "kind": "release",
+      "date": "2026-11-28T16:13:00.000Z",
+      "text": "Core Changes [16.5] Enable turbopackMinifyBeforeChunking by default: #102520 [16.5] [upgrade] Register the CI upgrade secrets from next upgrade --ci: #102513 [16.5] [upgrade] Ask for the model and effort in next upgrade --ci: #102512 [16.5] [upgrade] Set up CI upgrades with next upgrade --ci: #102511 [16.5] [upgrade] Write handoff files for CI runs: #102510 [16.5] Mark @next/mcp as private: #102451 Misc Changes [16.5] ci(trigger_release): print workflow inputs before the approval-gated job: #102529 [16.5] Use suite-specific names for externals-transitive fixture deps: #102479 Restore canary version 16.5.0-canary.67 after v16.5.0-preview.0 preview release Credits Huge thanks to @sokra, @lukesandberg, @devjiwonchoi, and @mischnic for helping!"
+    },
+    {
+      "id": "dev:5137547",
+      "title": "What If Every AI Model Was a Pokémon? I Built It.",
+      "url": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl",
+      "link": null,
+      "source": "DEV Community",
+      "category": "Next.js",
+      "kind": "community",
+      "date": "2026-11-28T10:30:51.000Z",
+      "text": "Every week, there's a new AI model. GPT, Claude, Gemini, DeepSeek... and then comes Pro, Flash,...",
+      "score": 29,
+      "comments": 10
+    }
+  ]
+}
