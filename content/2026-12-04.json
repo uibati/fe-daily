@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-04",
+  "items": [
+    {
+      "id": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
+      "title": "Vercel CDN adds cache bypass rules for frameworks",
+      "url": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-03T18:08:00.000Z",
+      "text": "Frameworks can now add rules that serve or bypass a cached page based on headers from the request, the cached response, or both. afterCacheBypass Bypass rules are set through the , which frameworks can use to produce a Vercel deployment with platform features like Vercel Functions, routing, and caching.Build Output API Vercel checks the rules in order. If a rule matches, Vercel bypasses the cache and invokes the function, and the response is served with . If no rule matches, Vercel serves the cached page. Rules apply only to prerendered pages, not API routes or server-rendered pages.x-vercel-cache: BYPASS is the first framework to use these rules. Previously, on partially prerendered pages, Next.js bypassed the cache for every request from such as Bingbot and Slackbot. These bots need complete metadata, and Next.js could not tell whether the cached page included it. bypasses only when the metadata is missing, with no configuration beyond upgrading. On nextjs.org, over 70% of those requests are now cache hits.Next.jsHTML-limited botsNext.js 16.5 Read the to configure your first rule. documentationafterCacheBypass Read more"
+    },
+    {
+      "id": "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
+      "title": "Builds now initialize up to 14s faster",
+      "url": "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-03T11:52:44.606Z",
+      "text": "The slowest build cache restores dropped from seconds to milliseconds. The gain carries into build initialization, the stretch between build start and the build command running. Across all plans that phase is now 2.3s faster on average, and 6.5s faster at P90. The improvement grows with build cache size, with P99 improving most at 14s faster. Two examples from real builds, measured before and after the change: Learn more in the .build cache documentation Read more A small Python backend: build initialization is now ~35% faster The build cache restore went from 1.3s to 3ms One of our largest Next.js docs sites: build initialization is now ~30% faster The build cache restore went from 8.6s to 8ms"
+    },
+    {
+      "id": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+      "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+      "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-03T05:00:00.000Z",
+      "text": "On December 2, the NSA to accelerate industry-wide movement to post-quantum cryptography.issued guidance The notice was published in response to recent advances in AI’s mathematical and cryptographic capabilities. U.S. agencies emphasized that there is no immediate, widespread threat today, and Vercel has already deployed protections that follow NSA best practices: Still, preparation for a post-quantum future is a priority, and we are already taking steps to ensure our customers’ workloads stay safe. We are moving digitally signed OIDC tokens to post-quantum algorithms and are ready to roll out post-quantum TLS certificates automatically as certificate authorities adopt new standards and browsers implement them with no customer action required. Here are the layers of protection on Vercel across incoming traffic, outgoing traffic, and authentication. Users access agents and applications running on Vercel through browsers, API clients, and other agents. The communication between those systems happens over , which encrypt traffic in transit and verify that the servers clients connect to are who they claim to be.Transport Layer Security (TLS) connections Vercel already prefers TLS 1.3 "
+    },
+    {
+      "id": "https://vercel.com/blog/ai-sdk-7-1",
+      "title": "AI SDK 7.1",
+      "url": "https://vercel.com/blog/ai-sdk-7-1",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-03T00:00:00.000Z",
+      "text": "Today we are announcing the release of AI SDK 7.1. AI SDK 7 gave you the primitives to build end-to-end production agents and frameworks, and 7.1 adds the controls you need to manage the long-running tasks and loops they run at scale. That includes steering in-flight turns, scaling to large toolsets, recovering from mid-stream errors, and tracing multi-process workflows as a single run. AI SDK 7.1 adds control and durability across 9 categories: AI SDK also moves to a fixed : monthly minor releases and one major release per year.release cadence AI SDK now follows a fixed release schedule: AI SDK 5 support ends at the end of 2026. AI SDK 6 support ends on June 1, 2027. AI SDK 7 introduced , one API to run established agent harnesses such as Claude Code, Codex, and Pi. It gains five more harnesses and steering for Codex, alongside the first provider-independent tools.HarnessAgent Teams standardize on different coding agents, and each agent has its own sessions, events, and tool formats. Five more runtimes plug into : Cline, Cursor, fx, GitHub Copilot, and Grok Build. Like the existing adapters, each new adapter normalizes the runtime's sessions, stream events, tools, and usage into t"
+    },
+    {
+      "id": "9aadcd6d-a219-4593-aedb-eb6512296589",
+      "title": "How I QA my dad's business app with a swarm of AI agents on Expo",
+      "url": "https://expo.dev/blog/qa-swarm-expo-simulators-business-app",
+      "source": "Expo Blog",
+      "category": "React Native",
+      "kind": "blog",
+      "date": "2026-12-03T17:10:00.000Z",
+      "text": "Tyler Williams maintains an app for his dad's business on the side. Here's how QA Swarm on Expo Simulators gives him regression checks he can trust."
+    },
+    {
+      "id": "https://socket.dev/blog/zero?utm_medium=feed",
+      "title": "Introducing Socket Zero: Automated Vulnerability Remediation at Scale",
+      "url": "https://socket.dev/blog/zero?utm_medium=feed",
+      "source": "Socket.dev Blog",
+      "category": "Diğer",
+      "kind": "security-blog",
+      "date": "2026-12-03T17:01:14.231Z",
+      "text": "Today we're introducing Socket Zero, our automated vulnerability remediation platform, and announcing that we've developed security patches covering 100% of known, patchable RubyGems CVEs reviewed before December 1, 2026, across all severity levels. These patches are targeted security fixes that eliminate vulnerabilities without upgrading dependencies or changing package versions. RubyGems is the first open source ecosystem where we've achieved this level of coverage. We intend to extend it across every major open source ecosystem. We've spent years building technology to detect malicious packages and other security threats across open source at scale. Now we're applying that same ambition to remediation, building the infrastructure to develop and validate security fixes across entire ecosystems. AI has fundamentally changed how quickly vulnerabilities can be discovered. We believe it can also help solve the much harder engineering problem of fixing them safely at that scale. AI Is Accelerating Vulnerability Discovery # AI is now finding vulnerabilities that could have stayed buried in software for years and figuring out how to exploit them. Anthropic demonstrated how Claude Mythos"
+    },
+    {
+      "id": "dev:5175265",
+      "title": "I Added a Battle Mode to ModelDex — Let AI Models Fight!",
+      "url": "https://dev.to/ihssmaheel/i-added-a-battle-mode-to-modeldex-let-ai-models-fight-4d7i",
+      "link": null,
+      "source": "DEV Community",
+      "category": "Next.js",
+      "kind": "community",
+      "date": "2026-12-03T12:53:09.000Z",
+      "text": "Comparing AI models usually means staring at a table, opening four tabs, and reading numbers until...",
+      "score": 23,
+      "comments": 2
+    }
+  ]
+}
