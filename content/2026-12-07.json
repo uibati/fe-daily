@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "id": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
+      "title": "v16.5.1",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
+      "source": "Next.js Releases",
+      "category": "Next.js",
+      "kind": "release",
+      "date": "2026-12-07T11:56:17.000Z",
+      "text": "v16.5.1"
+    },
+    {
+      "id": "https://github.com/react/react-native/releases/tag/v0.88.2",
+      "title": "v0.88.2",
+      "url": "https://github.com/react/react-native/releases/tag/v0.88.2",
+      "source": "React Native Releases",
+      "category": "React Native",
+      "kind": "release",
+      "date": "2026-12-07T12:45:32.000Z",
+      "text": "v0.88.2"
+    },
+    {
+      "id": "https://github.com/react/react-native/releases/tag/latest",
+      "title": "latest",
+      "url": "https://github.com/react/react-native/releases/tag/latest",
+      "source": "React Native Releases",
+      "category": "React Native",
+      "kind": "release",
+      "date": "2026-12-07T12:45:35.000Z",
+      "text": "latest"
+    }
+  ]
+}
