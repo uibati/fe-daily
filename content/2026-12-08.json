@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "id": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+      "title": "Workflow SDK adds durable rate limits",
+      "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-08T01:00:00.000Z",
+      "text": "The now has , which lets you control how often your workflows call an API, a model provider, or anything else you put behind a key. Every run in a project and environment shares the key's limit, so a thousand runs started at once stay under it instead of all firing together.Workflow SDKexperimental_rateLimit() The most common use case is keeping your calls to an API under that API's own rate limit. Call in a workflow before the step that makes the call. A call whose slot is free resolves at once.experimental_rateLimit() With and , calls on a key go ahead at most one per second, across every run that uses the key.limit: 60period: \"1m\" A call that must wait suspends the run until its slot, the same way does, so a long wait uses no compute. Calls in parallel each take their own slot.sleep() With and , the first call resolves at once and the rest follow 100 ms apart.limit: 10period: \"1s\" is available in 5.8.0 and later. A key can guard anything your runs share, so the same primitive paces sends, crawls, and any other work you want to hold to a rate.experimental_rateLimit()workflow See the for , bursts, and key naming.rate limits documentationmaxWait Read more"
+    },
+    {
+      "id": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+      "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
+      "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-07T05:00:00.000Z",
+      "text": "You can now stream the desktop of a to your browser or chat client with , an open-source tool from Vercel Labs. Vercel Sandboxscreen-relay Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control the remote desktop from your computer, watch your agent control it with the screen-relay CLI, or work alongside your agent in the sandbox. Install the 4.12.0 or later and sign in with . Then create a sandbox from the prebuilt screen-relay image:Sandbox CLIsandbox login Start the sandbox's desktop. The command prints a viewer link with an access token: The image includes screen-relay and a desktop, so it starts in seconds. Open the full viewer link in Chrome, Edge, or Safari to control the desktop with your own mouse and keyboard. Anyone with the link can view and control the desktop, so keep it private. Vercel Labs rebuilds the tag daily from a . For a reproducible environment, pin a version tag or image digest. latestVercel Managed Image To open an application on the Sandbox desktop, start it with : screen-relay run Only one viewer or agent controls input at a time, and the viewer starts with control. To hand the desktop to an agent t"
+    },
+    {
+      "id": "https://socket.dev/blog/github-mops-stealer?utm_medium=feed",
+      "title": "Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads",
+      "url": "https://socket.dev/blog/github-mops-stealer?utm_medium=feed",
+      "source": "Socket.dev Blog",
+      "category": "Diğer",
+      "kind": "security-blog",
+      "date": "2026-12-07T22:38:58.312Z",
+      "text": "In the days leading up to the Thanksgiving holiday in the US, Socket Threat Research identified hundreds of GitHub accounts used to distribute Mops Stealer, a relatively new infostealer family. The malware steals credentials from web browsers, crypto wallets, gaming services, chat clients and AI providers, as well as VPN and server passwords. In total we identified more than 3,500 malicious repositories across more than 350 accounts. We discovered the campaign through hundreds of GitHub repositories whose Pages sites used JavaScript to decode hidden content and reveal download links. These repositories had varying descriptions and titles but shared the same basic template and code. Each repo referenced a popular game or application: Roblox scripts, game cheats, cracked software, local AI tools, emulators and crypto trading bots. Many also targeted specific languages, such as Turkish, Polish, German and Brazilian Portuguese. Each also contained a README.md with similar images and nonsensical technical descriptions. In each repository, the code was an encrypted redirect to download a ZIP archive. To avoid automatic detection, the threat actor password-protected each of these ZIP arch"
+    },
+    {
+      "id": "https://socket.dev/blog/nuget-staged-publishing?utm_medium=feed",
+      "title": "NuGet Adds Staged Publishing After Years of Patch Tuesday Release Delays",
+      "url": "https://socket.dev/blog/nuget-staged-publishing?utm_medium=feed",
+      "source": "Socket.dev Blog",
+      "category": "Diğer",
+      "kind": "security-blog",
+      "date": "2026-12-07T16:17:48.144Z",
+      "text": "Microsoft has introduced staged publishing on NuGet.org, allowing maintainers to upload and validate packages before making them publicly available. The feature addresses release coordination problems first raised nearly a decade ago, when publishing hundreds of interdependent packages on Patch Tuesday could leave portions of a release unavailable to users. Staged publishing also introduces a security checkpoint between automated package uploads and public distribution. Maintainers can restrict CI/CD credentials to staging packages, requiring a separate approval before they become available to consumers. The rollout was a bit bumpy, with maintainers reporting HTTP 500 errors affecting package pages and staging groups, some of which prevented releases. Microsoft moved quickly to address the issues, confirming on December 3 that two related bugs had been fixed. NuGet's changes follow similar publishing security controls introduced by npm earlier this year, as package registries increasingly separate the ability to prepare a release from the authority to distribute it. A Nine-Year Request Driven by Patch Tuesday Delays # The origins of NuGet's staging feature can be traced to a GitHub"
+    }
+  ]
+}
