@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "id": "https://github.com/react/react-native/releases/tag/v0.89.0",
+      "title": "v0.89.0",
+      "url": "https://github.com/react/react-native/releases/tag/v0.89.0",
+      "source": "React Native Releases",
+      "category": "React Native",
+      "kind": "release",
+      "date": "2026-12-09T13:05:04.000Z",
+      "text": "v0.89.0"
+    },
+    {
+      "id": "https://github.com/nodejs/node/releases/tag/v26.15.0",
+      "title": "2026-12-09, Version 26.15.0 'Lithium' (LTS), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v26.15.0",
+      "source": "Node.js Releases",
+      "category": "Node.js",
+      "kind": "release",
+      "date": "2026-12-09T08:56:45.000Z",
+      "text": "This is a security release. Notable Changes (CVE-2026-143941) http2: keep FileHandle alive during in-flight reads (Paolo Insogna) – High (CVE-2026-143942) tls: reset authorized when renegotiating (Tim Perry) – High (CVE-2026-143943) tls: handle bracketed IPv6 server identities (Paolo Insogna) – High (CVE-2026-143948) crypto: avoid prompts when parsing public PEM (Filip Skokan) – High (CVE-2026-143884) http2: detect termination after GOAWAY is sent (Antoine du Hamel) – Medium (CVE-2026-143936) http2: retain inbound DATA memory until consumed (Paolo Insogna) – Medium (CVE-2026-143937) tls: disable resumption for PSK servers with no session id context (Paolo Insogna) – Medium (CVE-2026-143938) tls: treat an explicit empty ca list as own trust store (Paolo Insogna) – Medium (CVE-2026-143940) tls: apply crl of a certificate-less context (Paolo Insogna) – Medium (CVE-2026-143946) fs: harden the one-round-trip read and write jobs (Mohamed Sayed) – Medium (CVE-2026-143947) tls: harden external sessions with SNI binding (Matteo Collina) – Medium (CVE-2026-143949) net: preserve blockList when transferring server to worker (Paolo Insogna) – Medium (CVE-2026-144275) http: redact credentials in"
+    },
+    {
+      "id": "https://github.com/nodejs/node/releases/tag/v24.24.0",
+      "title": "2026-12-09, Version 24.24.0 'Krypton' (LTS), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v24.24.0",
+      "source": "Node.js Releases",
+      "category": "Node.js",
+      "kind": "release",
+      "date": "2026-12-09T08:56:39.000Z",
+      "text": "This is a security release. Notable Changes (CVE-2026-143941) http2: keep FileHandle alive during in-flight reads (Paolo Insogna) – High (CVE-2026-143942) tls: reset authorized when renegotiating (Tim Perry) – High (CVE-2026-143943) tls: handle bracketed IPv6 server identities (Paolo Insogna) – High (CVE-2026-143948) crypto: avoid prompts when parsing public PEM (Filip Skokan) – High (CVE-2026-143884) http2: detect termination after GOAWAY is sent (Paolo Insogna) – Medium (CVE-2026-143936) http2: retain inbound DATA memory until consumed (Paolo Insogna) – Medium (CVE-2026-143937) tls: disable resumption for PSK servers with no session id context (Paolo Insogna) – Medium (CVE-2026-143938) tls: treat an explicit empty ca list as own trust store (Paolo Insogna) – Medium (CVE-2026-143940) tls: apply crl of a certificate-less context (Paolo Insogna) – Medium (CVE-2026-143947) tls: harden external sessions with SNI binding (Matteo Collina) – Medium (CVE-2026-143949) net: preserve blockList when transferring server to worker (Paolo Insogna) – Medium (CVE-2026-144275) http: redact credentials in unparsable proxy URLs (Paolo Insogna) – Medium (CVE-2026-144276) https: prevent per-request ide"
+    },
+    {
+      "id": "https://github.com/nodejs/node/releases/tag/v22.24.0",
+      "title": "2026-12-09, Version 22.24.0 'Jod' (LTS), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v22.24.0",
+      "source": "Node.js Releases",
+      "category": "Node.js",
+      "kind": "release",
+      "date": "2026-12-09T08:56:33.000Z",
+      "text": "This is a security release. Notable Changes (CVE-2026-143941) http2: keep FileHandle alive during in-flight reads (Paolo Insogna) – High (CVE-2026-143942) tls: reset authorized when renegotiating (Tim Perry) – High (CVE-2026-143943) tls: handle bracketed IPv6 server identities (Paolo Insogna) – High (CVE-2026-143948) crypto: avoid prompts when parsing public PEM (Filip Skokan) – High (CVE-2026-143884) http2: detect termination after GOAWAY is sent (Paolo Insogna) – Medium (CVE-2026-143936) http2: retain inbound DATA memory until consumed (Paolo Insogna) – Medium (CVE-2026-143937) tls: disable resumption for PSK servers with no session id context (Paolo Insogna) – Medium (CVE-2026-143938) tls: treat an explicit empty ca list as own trust store (Paolo Insogna) – Medium (CVE-2026-143940) tls: apply crl of a certificate-less context (Paolo Insogna) – Medium (CVE-2026-143947) tls: harden external sessions with SNI binding (Matteo Collina) – Medium (CVE-2026-144275) http: redact credentials in unparsable proxy URLs (Paolo Insogna) – Medium (CVE-2026-144276) https: prevent per-request identity check reuse (Paolo Insogna) – Medium (CVE-2026-144277) tls: only resume authorized client sessio"
+    },
+    {
+      "id": "/blog/release/v26.15.0?1796806656078",
+      "title": "Node.js 26.15.0 (LTS)",
+      "url": "https://nodejs.org/en/blog/release/v26.15.0",
+      "source": "Node.js Blog",
+      "category": "Node.js",
+      "kind": "blog",
+      "date": "2026-12-09T08:57:36.000Z",
+      "text": ""
+    },
+    {
+      "id": "/blog/release/v24.24.0?1796806646532",
+      "title": "Node.js 24.24.0 (LTS)",
+      "url": "https://nodejs.org/en/blog/release/v24.24.0",
+      "source": "Node.js Blog",
+      "category": "Node.js",
+      "kind": "blog",
+      "date": "2026-12-09T08:57:26.000Z",
+      "text": ""
+    },
+    {
+      "id": "/blog/release/v22.24.0?1796806642493",
+      "title": "Node.js 22.24.0 (LTS)",
+      "url": "https://nodejs.org/en/blog/release/v22.24.0",
+      "source": "Node.js Blog",
+      "category": "Node.js",
+      "kind": "blog",
+      "date": "2026-12-09T08:57:22.000Z",
+      "text": ""
+    },
+    {
+      "id": "/blog/vulnerability/december-2026-security-releases?1796774400000",
+      "title": "Wednesday, December 9, 2026 Security Releases",
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+      "source": "Node.js Blog",
+      "category": "Node.js",
+      "kind": "blog",
+      "date": "2026-12-09T00:00:00.000Z",
+      "text": ""
+    },
+    {
+      "id": "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+      "title": "Create custom monitors for Speed Insights and Web Analytics",
+      "url": "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-09T00:00:00.000Z",
+      "text": "Custom monitors for and are now available to Pro and Enterprise teams without an subscription, which these metrics previously required.Speed InsightsWeb AnalyticsObservability Plus A custom monitor evaluates a metric and notifies you when it crosses a threshold or moves anomalously, such as LCP p75 rising above your target or page views dropping below their recent baseline. In the dashboard, navigate to , click , choose , and select a Speed Insights or Web Analytics metric for your project.Settings > AlertsAdd MonitorCustom To create a monitor from the Vercel CLI, first define the monitor in a JSON file. This example alerts when LCP p75 rises above 2.5 seconds: Then add the monitor with :vercel monitors add Speed Insights monitors require the Speed Insights Plus package to be enabled on the project. Web Analytics monitors require Web Analytics to be enabled. A newly enabled product may need time to gather enough data to cover the alert window before a monitor can evaluate. Custom monitors for other metrics still require Observability Plus. Existing custom-monitor charges continue to apply, billed at $0.0035 per GB of data scanned. Read how to to get started.create a custom monitor "
+    },
+    {
+      "id": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+      "title": "Giving new grads tokens to build the future",
+      "url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-08T21:34:00.000Z",
+      "text": "The people who will build the future with AI are still in the classroom. News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating all kinds of work. But I’ve never been more optimistic about the opportunity each new graduate has to make a lasting impact. AI is one of the most transformative technologies in history, and they will be the first people to start their careers with the full power of agents at their fingertips. Those of us who came of age in a pre-LLM world tend to frame changes through the lens of the world we already know, but the most exciting things to be built are the new products, experiences, and jobs that we haven’t imagined yet. That’s why Vercel is partnering with to help new grads shape the world they want to live and work in.New Work Foundation We are donating $200,000 in tokens, $100,000 in credits, and a cash gift to members of , the foundation’s free platform for recent grads. Participants will receive credits for models from Google, Anthropic, and OpenAI.AI Gatewayv0dearCC I started building on the web at age ten with a Windows 95 PC and no one telling me what was possible. I discovered"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
+      "title": "Vercel Toolbar now supports custom commands",
+      "url": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-08T16:25:00.000Z",
+      "text": "You can now add custom commands to the .Vercel Toolbar Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumping from a page to its CMS entry or autofilling a form. Commands are visible only to your team's members. Site visitors and external collaborators don't see them. Add the package and define a command with the hook from or use from outside React. @vercel/toolbaruseCommand@vercel/toolbar/reactcreateCommand@vercel/toolbar/commands See the for more information.custom commands documentation Read more"
+    },
+    {
+      "id": "https://swmansion.com/insights/private-tls-key-leak-and-rce-in-nginx-gateway-fabric/",
+      "title": "Private TLS Key Leak + Remote Code Execution in NGINX Gateway Fabric 2.9.1",
+      "url": "https://swmansion.com/insights/private-tls-key-leak-and-rce-in-nginx-gateway-fabric/",
+      "source": "Software Mansion Blog",
+      "category": "React Native",
+      "kind": "blog",
+      "date": "2026-12-09T00:00:00.000Z",
+      "text": "Two flaws in NGINX Gateway Fabric 2.9.1 let a tenant read TLS private keys and run its own code in a shared NGINX. Fixed in 2.9.2. Here is how they work."
+    },
+    {
+      "id": "dev:5214449",
+      "title": "Show DEV: Building Forxé Cozy Cabin — A Zero-Asset Interactive Christmas-special Holiday Web App (PART 1) 🎄☕🔥",
+      "url": "https://dev.to/necoz/show-dev-building-forxe-cozy-cabin-a-zero-asset-interactive-holiday-web-app-part-1-46ck",
+      "link": null,
+      "source": "DEV Community",
+      "category": "React",
+      "kind": "community",
+      "date": "2026-12-08T12:18:45.000Z",
+      "text": "How I built an interactive 3D-perspective holiday cabin with procedural Web Audio soundscapes, a multi-layered fluffy cat-fur rug canvas, and zero external MP3 or PNG assets.",
+      "score": 44,
+      "comments": 29
+    },
+    {
+      "id": "dev:5215406",
+      "title": "Show DEV: Forxé Cozy Cabin (PART 2) — Realistic River-Stone Fireplace & Layered Christmas Tree 🎄🔥",
+      "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-2-dark-spruce-walls-river-stone-fireplace-realistic-2chd",
+      "link": null,
+      "source": "DEV Community",
+      "category": "React",
+      "kind": "community",
+      "date": "2026-12-08T14:42:28.000Z",
+      "text": "Part 2 of our zero-asset interactive Christmas web app: upgrading to dark spruce plank walls, a layered-bough Christmas tree, irregular river-stone arch fireplace, and volumetric fire.",
+      "score": 34,
+      "comments": 6
+    },
+    {
+      "id": "dev:5203219",
+      "title": "Lysis now learns from twice as many repos and is tested on 104,980 issues",
+      "url": "https://dev.to/harsh0641/lysis-now-learns-from-twice-as-many-repos-and-is-tested-on-104980-issues-2e41",
+      "link": "https://harshvora146.medium.com/i-tested-my-ml-model-honestly-it-beat-good-first-issue-labels-by-43-1f19b9379302",
+      "source": "DEV Community",
+      "category": "Next.js",
+      "kind": "community",
+      "date": "2026-12-08T20:08:48.000Z",
+      "text": "I went back for more data after my first post. Here's what happened to the numbers. Lysis ranks a...",
+      "score": 25,
+      "comments": 10
+    }
+  ]
+}
