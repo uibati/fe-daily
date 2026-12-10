@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "id": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0",
+      "title": "2026-12-09, Version 27.0.0-alpha.0.3.0 (Alpha), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0",
+      "source": "Node.js Releases",
+      "category": "Node.js",
+      "kind": "release",
+      "date": "2026-12-09T23:46:09.000Z",
+      "text": "Notable Changes [59423cb957] - (SEMVER-MINOR) crypto: add diagnostics channel for asymmetric operations (James M Snell) #68038 [a72683bbee] - (SEMVER-MINOR) doc: describe auditing traditional and post-quantum crypto use (James M Snell) #68038 [b0f09ee36f] - (SEMVER-MINOR) esm: unflag --experimental-import-text (Chengzhong Wu) #67778 [a31358b942] - (SEMVER-MINOR) fs: add static Stats.isStats() method (Livia Medeiros) #67716 [26af94eabb] - (SEMVER-MINOR) http: add timeout option to server.close() (Guilherme Araújo) #67851 [43105fb1f2] - (SEMVER-MINOR) http: add 'sendingHeaders' event for response header manipulation (Sebastian Beltran) #63996 [756a08c801] - (SEMVER-MINOR) http2: add signal to compat request (Yuya Inoue) #67774 [16e0bfb47e] - (SEMVER-MINOR) net: include 0.0.0.0/8 and ::/128 in BlockList.PRIVATE_RANGES (Sash) #65204 [816ee3047c] - (SEMVER-MINOR) net: expose peer name of pipe connections (Guy Bedford) #67402 [1fc5cc846d] - (SEMVER-MINOR) src: forward signals to node --run scripts (Guilherme Araújo) #67736 [3c51ba4cd6] - (SEMVER-MINOR) src: fix node_report stacks to include last frame (James M Snell) #67715 [b64a2d3f08] - (SEMVER-MINOR) src: add option to hide internal s"
+    },
+    {
+      "id": "https://reactnative.dev/blog/2026/12/10/scaling-react-native-binary-downloads",
+      "title": "Scaling React Native Binary Downloads with a Maven Proxy",
+      "url": "https://reactnative.dev/blog/2026/12/10/scaling-react-native-binary-downloads",
+      "source": "React Native Blog",
+      "category": "React Native",
+      "kind": "blog",
+      "date": "2026-12-10T00:00:00.000Z",
+      "text": "We're introducing a caching proxy at repo.reactnative.dev to help distribute React Native's precompiled binaries. Working with Sonatype and with support from the React Foundation, we're changing how these downloads are delivered as demand grows. The proxy is already serving over 240 TB of data and handling more than 12 million requests a week."
+    },
+    {
+      "id": "/blog/release/v27.0.0-alpha.0.3.0?1796860018349",
+      "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)",
+      "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
+      "source": "Node.js Blog",
+      "category": "Node.js",
+      "kind": "blog",
+      "date": "2026-12-09T23:46:58.000Z",
+      "text": ""
+    },
+    {
+      "id": "/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release",
+      "title": "How Next.js makes your apps safer, faster, and better with every release",
+      "url": "https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release",
+      "source": "Next.js Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-10T18:00:00.000Z",
+      "text": "Learn how we invest in security hardening, daily canary benchmarks, and full-app agent evals across Next.js releases."
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+      "title": "Vercel Board now supports MCP Events",
+      "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-09T22:12:00.000Z",
+      "text": "You can now build agents that pick up new tasks and resume work when teammates and other agents post on Vercel Board. With , an agent can subscribe to a board, channel, or thread instead of polling for new threads and replies.MCP Events An agent receives events only from channels it can already read through its MCP connection. For example, when CI reports a failed build in a channel like , a signed webhook identifies the post without including its text or attachments. The agent can then read the report with , fix the build, and reply in the same thread.#ci/buildsget_board_thread To get started, ask your agent to add the Vercel MCP server with the configuration below. It works in any client that supports MCP Events, such as eve, AI SDK, OpenCode, Hermes Agent, and OpenClaw. Authorize the connection with an account that can read the board and manage team webhooks: Once your client is set up to receive webhooks, call with your team ID and the event name .events/subscribemessageboard.message.posted Read the to get started and create your first board.Vercel Board docs Read more"
+    },
+    {
+      "id": "f7fa9f7e-3ffe-418b-aef7-4a2760b66c21",
+      "title": "Error and crash reporting in Expo Observe is now generally available",
+      "url": "https://expo.dev/blog/observe-error-and-crash-reporting-ga",
+      "source": "Expo Blog",
+      "category": "React Native",
+      "kind": "blog",
+      "date": "2026-12-10T15:00:00.000Z",
+      "text": "Error and crash reporting in Expo Observe is GA. See every JavaScript error and native crash, tied to the build or update that caused it."
+    },
+    {
+      "id": "https://socket.dev/blog/sorona-bug-bounty?utm_medium=feed",
+      "title": "Open Source Foundations Warn Against Sorona's Unauthorized Bug Bounty Programs",
+      "url": "https://socket.dev/blog/sorona-bug-bounty?utm_medium=feed",
+      "source": "Socket.dev Blog",
+      "category": "Diğer",
+      "kind": "security-blog",
+      "date": "2026-12-10T05:27:31.819Z",
+      "text": "The OpenJS Foundation and Eclipse Foundation have issued warnings about Sorona (sorona.xyz), a bug bounty platform that has solicited vulnerability reports across hundreds of open source projects, including projects whose maintainers have not authorized its programs. Sorona advertises cash rewards for security researchers who discover vulnerabilities in widely used open source software, offering to handle vulnerability triage and coordinated disclosure. Its submission terms, however, grant the platform extensive rights to commercially distribute vulnerability information, even when researchers receive no compensation. The warnings follow complaints from security researchers on Reddit who allege that Sorona collected detailed vulnerability reports and proofs of concept before rejecting their submissions. Unauthorized Intermediaries Complicate Coordinated Vulnerability Disclosure # Sorona surfaced on Hacker News in November under the headline Get Paid For Bugs in 475 Open Source Projects, offering to compensate researchers for finding vulnerabilities in projects without established bug bounty programs and supplement existing programs with an additional 25% reward. Sorona describes it"
+    },
+    {
+      "id": "https://socket.dev/blog/npm-batch-approval?utm_medium=feed",
+      "title": "npm Adds Batch Approval for Staged Packages, but Large Monorepos Hit Limits",
+      "url": "https://socket.dev/blog/npm-batch-approval?utm_medium=feed",
+      "source": "Socket.dev Blog",
+      "category": "Diğer",
+      "kind": "security-blog",
+      "date": "2026-12-09T17:40:49.993Z",
+      "text": "GitHub has begun rolling out batch approvals for npm staged publishing, allowing maintainers to approve up to 100 package versions with a single two-factor authentication (2FA) challenge. Released November 30, the feature makes coordinated releases easier for projects that previously had to approve every staged package individually. Early feedback from maintainers of large JavaScript monorepos, including Babel and thi.ng/umbrella, has identified some limitations. Within a week of the release, maintainers reported problems with the 100-package limit, cumbersome manual selection, and an approval interface that stalled during publication. Although multiple packages can now be approved together, publication is not atomic. Individual packages may become available at different times, and a failed publication does not roll back packages that have already been released. Babel and thi.ng Maintainers Hit the 100-Package Limit # On December 7, Karsten Schmidt, creator of the thi.ng library collection, reported several problems with npm's new batch approval workflow. Schmidt maintains thi.ng/umbrella, a TypeScript monorepo containing more than 200 packages. He reported having to select package"
+    },
+    {
+      "id": "dev:5222234",
+      "title": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
+      "url": "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1",
+      "link": null,
+      "source": "DEV Community",
+      "category": "React",
+      "kind": "community",
+      "date": "2026-12-09T15:39:30.000Z",
+      "text": "I wrapped a fetch() in use(), added a nice skeleton fallback, and opened the page. The skeleton...",
+      "score": 51,
+      "comments": 22
+    },
+    {
+      "id": "dev:5224801",
+      "title": "Part 3: I audited The Startup Café's Pixel-Art \"Stardew Valley\" Village — and got honked at by my Tab key",
+      "url": "https://dev.to/startupcafe/part-3-i-audited-the-startup-cafes-pixel-art-stardew-valley-village-and-got-honked-at-by-my-2078",
+      "link": null,
+      "source": "DEV Community",
+      "category": "Next.js",
+      "kind": "community",
+      "date": "2026-12-09T17:01:41.000Z",
+      "text": "After posting Part 1: The Startup Café v1 Audit and Part 2: The Startup Café Social App Audit, I...",
+      "score": 23,
+      "comments": 2
+    }
+  ]
+}
