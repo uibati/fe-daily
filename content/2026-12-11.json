@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "id": "https://vercel.com/changelog/vercel-passport-python",
+      "title": "Vercel Passport Python SDK is now available",
+      "url": "https://vercel.com/changelog/vercel-passport-python",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-11T00:00:00.000Z",
+      "text": "The Python SDK for is now available.Vercel Passport Reading and verifying visitor identities no longer means decoding and checking the token yourself. The SDK mirrors the helpers in , with async and sync versions of each function.@vercel/passport Read the visitor’s identity in a route: verifies the Passport token on each request. You can return the identity directly because the bearer token is left out of serialized output and logs.get_identity() To send the visitor’s token to another backend, use , which throws an error if the request has no token.require_identity() Verify the token in the receiving backend: Set an identity for local development and tests: You can also set to generate a test identity. Local identities are ignored on every Vercel deployment except those with .VERCEL_PASSPORT_DEV=1VERCEL_ENV=development Vercel Passport is available on the Enterprise plan. Get started with or read the .pip install vercel-passportPassport Python SDK documentation Read more"
+    },
+    {
+      "id": "https://socket.dev/blog/changelog-ai-agents?utm_medium=feed",
+      "title": "Changelog Podcast: Ahmad Nassri on Securing Software in the Age of AI Agents",
+      "url": "https://socket.dev/blog/changelog-ai-agents?utm_medium=feed",
+      "source": "Socket.dev Blog",
+      "category": "Diğer",
+      "kind": "security-blog",
+      "date": "2026-12-10T18:02:04.441Z",
+      "text": "Socket CTO Ahmad Nassri recently joined Adam Stacoviak on The Changelog podcast for a wide-ranging discussion about the evolution of package registries, the changing nature of supply chain attacks, and what happens when developers delegate dependency decisions to AI agents. Drawing on his experience as the former CTO of npm, Ahmad explores the challenges of securing public package registries while preserving the openness that has made these ecosystems so successful. He also discusses how attackers are increasingly targeting development environments themselves, even weaponizing the AI coding agents developers have installed on their machines. In this episode, Ahmad and Adam dig into: The limitations of registry-level security and package cooldown periods How AI agents select dependencies and introduce new supply chain risks How self-propagating malware spreads across package ecosystems The security implications of MCP servers, AI skills, and editor extensions How AI development platforms like Replit are making security a built-in part of the developer experience Why AI-generated software could actually increase reliance on open source Ahmad also shares his personal approach to agent"
+    }
+  ]
+}
