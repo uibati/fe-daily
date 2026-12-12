@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "id": "https://socket.dev/blog/zotero-mcp-compromise?utm_medium=feed",
+      "title": "Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware",
+      "url": "https://socket.dev/blog/zotero-mcp-compromise?utm_medium=feed",
+      "source": "Socket.dev Blog",
+      "category": "Diğer",
+      "kind": "security-blog",
+      "date": "2026-12-11T22:14:47.608Z",
+      "text": "Malicious code was added to version 0.18.1 of the zotero-mcp-server package on PyPI, via developer compromise of their GitHub repository and release workflow. Zotero is a free, open source academic reference manager that helps you collect, organize, annotate, and cite research sources in one place. zotero-mcp-server , a community package with over 10,000 downloads per week, is designed to connect AI assistants to a user’s Zotero research library. Version 0.18.1 shipped with a concealed downloader. When an eligible user starts the MCP server or runs certain other valid CLI subcommands, the downloader fetches and launches native malware on Windows or macOS. Socket’s AI Scanner detected this threat in less than a minute after publication. After our Threat Research team looked further into the malware’s intended infection chain and where things began to fail for the threat actor, this case proved a great opportunity to showcase the impact of doing our own verification and dynamic analysis on compromised packages. # Unauthorized use of the maintainer’s GitHub account In a confirmation posted on December 11 at 03:46 UTC, the maintainer said that the malicious commits and release were pus"
+    }
+  ]
+}
