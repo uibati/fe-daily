@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-14",
+  "items": [
+    {
+      "id": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+      "title": "Vercel Agent can now clean up Vercel Flags",
+      "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-14T17:18:00.000Z",
+      "text": "can now clean up rolled-out flags by opening a pull request that removes the flag from your code.Vercel Agent Run to list stale flags with a reason for each. Then run to check whether a flag is ready to remove, and add to have Vercel Agent open the pull request for you to review and merge.vercel flags stalevercel flags cleanup--vercel-agent You can also start a cleanup from the flag page in the dashboard once a flag has served a single value in production for 3 days. Vercel Agent never merges the pull request, deploys, or changes the flag in Vercel. When it can't remove a flag safely, it reports why. Flags Cleanup Automation is in public beta on Pro and Enterprise plans and requires a connected GitHub repository and Vercel Agent. Cleanup runs are billed as , with no free allowance.Vercel Agent usage at standard rates Read the to get started.Flag Lifecycle and Cleanup documentation Read more"
+    },
+    {
+      "id": "https://vercel.com/changelog/test-connections-from-secure-compute-networks",
+      "title": "Test connections from Secure Compute networks",
+      "url": "https://vercel.com/changelog/test-connections-from-secure-compute-networks",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-14T13:00:00.000Z",
+      "text": "You can now run DNS resolution and TCP connection tests on your network directly from the Vercel dashboard.Secure Compute Previously, you had to deploy a workload inside your Secure Compute network to check whether it could reach a service. Now, when you start a test in the dashboard, Vercel runs it from each of the selected network's two private subnets. The subnets are in different Availability Zones, and you get a result from each. You can test a public host or a private service. For example, after peering your network with the VPC that hosts your database: Read the to get started.Secure Compute connection testing documentation Read more See which IPv4 and IPv6 addresses the database hostname resolves to from each subnet.DNS lookup: See whether each subnet can open a connection to the database port on the IPv4 addresses tested.TCP connection:"
+    },
+    {
+      "id": "dev:5263517",
+      "title": "Show DEV: Before AI Hallucinated, Software Just Broke Like This 💥",
+      "url": "https://dev.to/necoz/show-dev-before-ai-hallucinated-software-just-broke-like-this-3p4d",
+      "link": null,
+      "source": "DEV Community",
+      "category": "React",
+      "kind": "community",
+      "date": "2026-12-14T14:43:35.000Z",
+      "text": "An interactive museum of pre-AI tech fails you can actually play at oldisnotgold-tech.pages.dev.",
+      "score": 24,
+      "comments": 3
+    }
+  ]
+}
