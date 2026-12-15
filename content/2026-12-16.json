@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "id": "https://github.com/vercel/next.js/releases/tag/v16.5.2",
+      "title": "v16.5.2",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2",
+      "source": "Next.js Releases",
+      "category": "Next.js",
+      "kind": "release",
+      "date": "2026-12-15T21:23:41.000Z",
+      "text": "This release contains security fixes for the following advisories: High Platform credential disclosure via Server Action redirect chains in Next.js App Router Unsafe distDir exposes private build artifacts and Server Action encryption keys Unauthenticated denial of service in Next.js automatic HEAD handling of streaming Route Handlers Denial of service in Next.js Image Optimization via crafted TIFF image Denial of service in self-hosted Next.js image optimization Moderate Cross-site scripting via cross-origin link prefetch in Next.js App Router Authorization bypass in Next.js middleware (proxy) via duplicate query parameters Turbopack font fetching trusts compromised certificate authorities"
+    },
+    {
+      "id": "https://github.com/vercel/next.js/releases/tag/v15.5.31",
+      "title": "v15.5.31",
+      "url": "https://github.com/vercel/next.js/releases/tag/v15.5.31",
+      "source": "Next.js Releases",
+      "category": "Next.js",
+      "kind": "release",
+      "date": "2026-12-15T21:23:41.000Z",
+      "text": "This release contains security fixes for the following advisories: High Platform credential disclosure via Server Action redirect chains in Next.js App Router Unsafe distDir exposes private build artifacts and Server Action encryption keys Unauthenticated denial of service in Next.js automatic HEAD handling of streaming Route Handlers Denial of service in Next.js Image Optimization via crafted TIFF image Denial of service in self-hosted Next.js image optimization Moderate Cross-site scripting via cross-origin link prefetch in Next.js App Router Authorization bypass in Next.js middleware (proxy) via duplicate query parameters Turbopack font fetching trusts compromised certificate authorities"
+    },
+    {
+      "id": "https://github.com/vercel/next.js/releases/tag/v15.5.30",
+      "title": "v15.5.30",
+      "url": "https://github.com/vercel/next.js/releases/tag/v15.5.30",
+      "source": "Next.js Releases",
+      "category": "Next.js",
+      "kind": "release",
+      "date": "2026-12-15T17:50:45.000Z",
+      "text": "v15.5.30"
+    },
+    {
+      "id": "https://github.com/react/react-native/releases/tag/v0.89.1",
+      "title": "0.89.1",
+      "url": "https://github.com/react/react-native/releases/tag/v0.89.1",
+      "source": "React Native Releases",
+      "category": "React Native",
+      "kind": "release",
+      "date": "2026-12-15T13:50:27.000Z",
+      "text": "Added Android specific React Native DevTools: InspectorNetworkReporter.reportRequestStart overload to report redirects, for networking stacks that replace NetworkingModule (26b4897f61 by @huntie) iOS specific React Native DevTools: RCTInspectorNetworkReporter maybeStoreResponseBody:body: method, to store text response previews from Swift (1dacaec1f1 by @huntie) React Native DevTools: RCTInspectorNetworkReporter method to report redirects, for networking stacks that replace RCTNetworking (e7ee65e14a by @huntie) Changed React Native DevTools: Upgrade react-devtools-core to 8.0.0 (48001cdb82 by @huntie) iOS specific ScrollView: Apply safe area content padding in the first frame a scroll view draws, not one frame later (37f43d75e2 by @huntie) Strip local symbols from the Release prebuilt React and ReactNativeDependencies frameworks (60170266bb by @chrfalch) Fixed Fix Fast Refresh losing hook signatures and non-exported components with Metro 0.83.2 and later (b591ab4a5e by @robhogan) VirtualizedList: VirtualizedList (and FlatList/SectionList) no longer calls onLayout with the layout of ListEmptyComponent (df5c1a1233 by @kagantemizkan) Android specific Close stale packager connections wh"
+    },
+    {
+      "id": "/blog/december-2026-security-release",
+      "title": "December 2026 Security Release",
+      "url": "https://nextjs.org/blog/december-2026-security-release",
+      "source": "Next.js Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-15T18:00:00.000Z",
+      "text": "The December 2026 security release for Next.js is now available"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire",
+      "title": "Vercel now supports Git repositories hosted on Entire",
+      "url": "https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-15T18:00:00.000Z",
+      "text": "You can now connect repositories from to Vercel.Entire Once connected, your project deploys automatically on every push. It also supports Vercel CI, which reports check results directly on commits in Entire. Select as your Git provider when you . For an existing project, connect your repository in .Entirecreate a new projectProject Settings → Git Learn more in the .Vercel for Entire documentation Read more"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-blocks-more-malicious-npm-packages-with-openssf-reports",
+      "title": "Vercel blocks more malicious npm packages with OpenSSF reports",
+      "url": "https://vercel.com/changelog/vercel-blocks-more-malicious-npm-packages-with-openssf-reports",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-15T00:00:00.000Z",
+      "text": "Vercel now blocks more malicious npm package versions using reports from the . Newly reported versions are typically blocked in new builds within minutes of appearing in the dataset.OpenSSF Malicious Packages dataset The reports are used in Vercel’s existing checks before and during installation and before deployment. This protection applies automatically across all plans, with no configuration required. If a blocked version is detected, the deployment fails with an error naming the package, version, and malware report ID. Vercel also attempts to invalidate the affected build cache. To fix the build, remove the dependency or update it to a safe version, update your lockfile, and redeploy. Learn more in the .documentation Read more"
+    },
+    {
+      "id": "https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans",
+      "title": "Security Review now supports scheduled Deep Scans",
+      "url": "https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-15T00:00:00.000Z",
+      "text": "Vercel Security Review can now run Deep Scans on a schedule. A scheduled scan can cover an entire GitHub repository or just one Vercel project connected to it. Deep Scans skip groups of files that haven’t changed since their last review, so repeat runs can cost less. Pro and Enterprise teams can have up to 20 schedules. Scheduled Deep Scans use the same rates as manual Deep Scans. Each run starts automatically, without a cost estimate to approve. Read the to learn more.Deep Scans documentation Read more Managing schedules Pricing Scans run daily, weekly, or monthly at a time you choose.Timing: Scheduled runs appear alongside manual runs under .Scan history:Scans You can edit or delete a schedule in the tab.Schedule changes:Scheduled"
+    },
+    {
+      "id": "https://vercel.com/changelog/python-3-15-is-now-available-on-vercel",
+      "title": "Python 3.15 is now available on Vercel",
+      "url": "https://vercel.com/changelog/python-3-15-is-now-available-on-vercel",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-15T00:00:00.000Z",
+      "text": "is now available for builds and Vercel Functions.Python 3.15 includes:This release Your project continues to use the Python version that you’ve already configured, or Python 3.12 by default. To switch to 3.15, set in and redeploy:requires-pythonpyproject.toml Python 3.15 is also available as a .managed image for Vercel Sandbox Learn more about .setting your project’s Python version Read more Mark an import as and Python won’t load the module until your code first uses it.Lazy imports:lazy Once you have the result you need, you can cancel the remaining tasks in a group with .Async tasks:asyncio.TaskGroup.cancel() Encoding and decoding are both faster in Python’s standard library.Base64: Using Python 3.15"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+      "title": "Vercel Terraform provider supports OIDC token exchange",
+      "url": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-14T16:49:00.000Z",
+      "text": "You can now run Terraform against Vercel without storing a long-lived Vercel API token. With version 5.32.1 or later, the supports exchanging an OIDC token issued to your workload, such as a GitHub Actions job, for a short-lived Vercel access token.Vercel Terraform provider To authenticate with OIDC, create a that matches your workload and grants the permissions Terraform needs. Set in the provider and pass the OIDC token with or .Vercel CLI OIDC policyteamoidc_tokenoidc_token_file_path See the for setup details.provider’s OIDC documentation Read more"
+    },
+    {
+      "id": "f5c3be22-3dac-4000-aec5-ae601ce8129d",
+      "title": "Drawing Doodle Brawl in code with Expo and Skia",
+      "url": "https://expo.dev/blog/doodle-brawl-drawn-in-code",
+      "source": "Expo Blog",
+      "category": "React Native",
+      "kind": "blog",
+      "date": "2026-12-15T17:00:00.000Z",
+      "text": "How Doodle Brawl: Ink Hero, a Most Creative winner at the 2026 Expo App Awards, draws its whole notebook world in code with React Native Skia."
+    },
+    {
+      "id": "https://socket.dev/blog/bex-compromise?utm_medium=feed",
+      "title": "Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs",
+      "url": "https://socket.dev/blog/bex-compromise?utm_medium=feed",
+      "source": "Socket.dev Blog",
+      "category": "Diğer",
+      "kind": "security-blog",
+      "date": "2026-12-15T13:10:28.506Z",
+      "text": "Socket's Threat Research team identified seven commits pushed directly to the main branch of the public bex-co/bex repository on December 15, 2026, that plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub Actions build logs into an exfiltration channel that requires no outbound network connection. bex is an open source, self-hosted deployment platform from bex.co, pitched as an AI-native alternative to Render: a git push triggers build and deploy on the user's own infrastructure, and AI agents are treated as first-class users. Its main repository, bex-co/bex, is written in Go and has roughly 2k GitHub stars. Summary # Socket analyzed a 47-minute sequence of seven commits authored under the repository maintainer's Git identity and pushed directly to main without a pull request or review. The sequence opens with a reconnaissance probe and then proceeds in two distinct generations. At 09:26 UTC, the operator committed a single harmless text file to test whether the repository's push-time gate would stop an arbitrary file reaching main. The first generatio"
+    },
+    {
+      "id": "https://socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil?utm_medium=feed",
+      "title": "19 Malicious Firefox Add-ons Steal Banking Credentials From Banco do Brasil Corporate Customers",
+      "url": "https://socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil?utm_medium=feed",
+      "source": "Socket.dev Blog",
+      "category": "Diğer",
+      "kind": "security-blog",
+      "date": "2026-12-14T18:54:50.924Z",
+      "text": "Socket's Threat Research Team found 19 malicious Firefox add-ons on Mozilla's official add-ons site (AMO) that steal internet banking credentials, session cookies and one-time codes from corporate customers of Banco do Brasil, and all 19 are still live on AMO at the time of writing. The add-ons pose as \"diagnostic\" tools that bank support supposedly asks the victim to install. They were published from 19 throwaway developer accounts in 89 public versions between February 11 and December 7, 2026. Mozilla blocked one more add-on with the same code and C2 infrastructure on August 28. Over nine months, the code grew from a login-request sniffer into a remote-controlled man-in-the-browser trojan: Support lure: the first listing and its popup say the add-on is used when \"support\" asks for it and is unlocked with a 6-digit activation code from support. Fake bank dialog: since March 2026, the add-ons inject a replica of Banco do Brasil's own \"Selecione uma conta e informe a senha\" dialog on the bank's corporate self-service pages, hide the bank's real password box, and send the branch (agência), account (conta) and 8-digit account password to the threat actor. Keylogging and session theft "
+    },
+    {
+      "id": "dev:5263513",
+      "title": "Show DEV: Building RepoChronology — Interactive Architecture Graphs, Guided Spotlights & Live Sandboxes (PART: 2)",
+      "url": "https://dev.to/necoz/show-dev-building-repochronology-interactive-architecture-graphs-guided-spotlights-live-1n79",
+      "link": null,
+      "source": "DEV Community",
+      "category": "React",
+      "kind": "community",
+      "date": "2026-12-15T14:28:01.000Z",
+      "text": "Part 2 of the RepoChronology series: building an interactive pan/zoom/drag Architecture Graph, Guided Code Spotlights, Annotated Diffs, and Director's Commentary.",
+      "score": 27,
+      "comments": 8
+    }
+  ]
+}
