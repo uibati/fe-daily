@@ -143,6 +143,39 @@
       "text": "Part 2 of the RepoChronology series: building an interactive pan/zoom/drag Architecture Graph, Guided Code Spotlights, Annotated Diffs, and Director's Commentary.",
       "score": 27,
       "comments": 8
+    },
+    {
+      "id": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
+      "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
+      "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-15T19:09:00.000Z",
+      "text": "DeepSeek V4.1 Flash 1214 is now available as a featured model in , with parallel tool calling and a 1M-token context window.Vercel Token Pass If you already use , your requests now use the 1214 weights instead of 1017. No configuration changes are needed.deepseek/deepseek-v4.1-flash is an Early Access subscription for Pro teams. For $30 per team per month, you get $150 in monthly credit for . Token Passfeatured models Use it in any coding agent or app connected to , including , , , , and apps built with the . Requests served through Token Pass have .AI GatewayfxPiClineCommand CodeAI SDKZero Data Retention To get started, subscribe on the in your team’s AI Gateway dashboard, then select in your connected agent’s model picker.Token Pass pagedeepseek/deepseek-v4.1-flash-1214 Learn more in the .Token Pass documentation Read more Token Pass"
+    },
+    {
+      "id": "https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls",
+      "title": "Workflow SDK adds concurrency controls",
+      "url": "https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-15T07:00:00.000Z",
+      "text": "The Workflow SDK now lets you limit how many workflow runs access a shared resource at once with . Runs using the same key wait their turn instead of all hitting the same account or service at once.experimental_lock() On Vercel, the limit is shared across workflows within a project and environment. Waiting runs suspend without using compute. By default, a lock allows one holder at a time: Set to allow multiple holders:concurrency On Vercel, supports values from 1 to 256. concurrency releases the slot at the end of its block. Slots also free automatically when their lease expires or the run ends, so a crashed or canceled run can’t permanently block them.await using Choose a lease longer than the work it protects. Expiry frees the slot but doesn’t stop an in-flight step. Downstream systems can check to reject stale writes from a previous holder.slot.fencingToken is available experimentally in 5.11.0 and later on the Vercel, Local, and Postgres Worlds. Update the SDK with , then add locks around the work you want to limit.experimental_lock()workflownpm install workflow@latest See the for setup and usage.concurrency documentation Read more"
+    },
+    {
+      "id": "dev:5252804",
+      "title": "Your React Compiler Is Opting Out and Not Telling You",
+      "url": "https://dev.to/johnnylemonny/your-react-compiler-is-opting-out-and-not-telling-you-3ckl",
+      "link": null,
+      "source": "DEV Community",
+      "category": "React",
+      "kind": "community",
+      "date": "2026-12-15T17:30:00.000Z",
+      "text": "React Compiler skips components it can't prove safe — and the build stays green. Here's how I find the silent bailouts and make them fail CI.",
+      "score": 21,
+      "comments": 13
     }
   ]
 }
