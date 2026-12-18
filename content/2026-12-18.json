@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "id": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0",
+      "title": "2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0",
+      "source": "Node.js Releases",
+      "category": "Node.js",
+      "kind": "release",
+      "date": "2026-12-17T17:28:51.000Z",
+      "text": "Notable Changes [192428e58a] - crypto: update root certificates to NSS 3.134 (Node.js GitHub Bot) #68239 [20ab07c2c6] - doc: add inoway46 to collaborators (Yuya Inoue) #68280 [749324307d] - (SEMVER-MINOR) permission: propagate drops to default workers (Paolo Insogna) #68181 [417396adf4] - src: read env files only from Node.js options (Paolo Insogna) #67642 [34745a8145] - src: add a JSON comment stripping utility (James M Snell) #68043 Commits [ac6ef7ffa5] - buffer: fix fill ignoring explicit end when offset is undefined (Hongbo Wen) #67696 [56c3bb0301] - build: fixup dtls build bug (James M Snell) #68266 [1cfb806792] - build: add scp_with_retry in upload targets (Antoine du Hamel) #68136 [4198343934] - crypto: fix various constant usages (James M Snell) #68266 [192428e58a] - crypto: update root certificates to NSS 3.134 (Node.js GitHub Bot) #68239 [286930ccb7] - crypto: share Web Crypto operation definitions (Filip Skokan) #68191 [eeac933a85] - crypto: restore SHA-3 HMAC key length defaults (Filip Skokan) #68118 [7af9390f1e] - crypto: check memory BIO input lengths (Filip Skokan) #68073 [06a9eed74f] - crypto: handle BIGNUM output allocation failures (Filip Skokan) #68073 [48fe0f8ec"
+    },
+    {
+      "id": "https://github.com/nodejs/node/releases/tag/v26.15.1",
+      "title": "2026-12-17, Version 26.15.1 'Lithium' (LTS), @RafaelGSS",
+      "url": "https://github.com/nodejs/node/releases/tag/v26.15.1",
+      "source": "Node.js Releases",
+      "category": "Node.js",
+      "kind": "release",
+      "date": "2026-12-17T15:17:57.000Z",
+      "text": "Commits [e849f9ed85] - benchmark: throw on invalid type in fs and webstorage (Minho Yoo) #66647 [89056a33fd] - buffer: use typed arrays for 64-bit BigInt accessors (Gürgün Dayıoğlu) #67549 [dc62ea4d7c] - buffer: share search range logic between indexOf implementations (James M Snell) #67495 [1ad6ffb6da] - buffer: stop clamping indexOf byteOffset to int32 (Ved Chaudhari) #67009 [362265582c] - build: keep PGO settings out of addon builds (Vladimir Morozov) #67638 [130fcef226] - build: re-run configure to regenerate out/Makefile (Christian Aurich Zanettini Martins) #67534 [6381c2fc68] - build: trigger devcontainer build from daily (Ethan Arrowood) #67153 [9eea805220] - build: fix AIX shared library exports generation (Stewart X Addison) #67359 [cedca7d95a] - build: fix GCC warnings when building V8 with gnu++20 (Joyee Cheung) #67279 [9b89681ba9] - build,win: update WinGet configurations to Python 3.15 (Mike McCready) #67431 [951875ec87] - child_process: copy split permission flag values (RafaelGSS) #66725 [9858cf2d8c] - crypto: deduplicate WebCrypto SPKI/PKCS#8 exporter lookup (James M Snell) #67495 [aaaf7482c8] - crypto: share asymmetric WebCrypto key import logic (James M Snell) #67"
+    },
+    {
+      "id": "/blog/release/v27.0.0-alpha.0.4.0?1797528577550",
+      "title": "Node.js 27.0.0-alpha.0.4.0 (Alpha)",
+      "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0",
+      "source": "Node.js Blog",
+      "category": "Node.js",
+      "kind": "blog",
+      "date": "2026-12-17T17:29:37.000Z",
+      "text": ""
+    },
+    {
+      "id": "/blog/release/v26.15.1?1797520729512",
+      "title": "Node.js 26.15.1 (LTS)",
+      "url": "https://nodejs.org/en/blog/release/v26.15.1",
+      "source": "Node.js Blog",
+      "category": "Node.js",
+      "kind": "blog",
+      "date": "2026-12-17T15:18:49.000Z",
+      "text": ""
+    },
+    {
+      "id": "/blog/vulnerability/december-2026-json-parse-vulnerability?1797465600000",
+      "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+      "source": "Node.js Blog",
+      "category": "Node.js",
+      "kind": "blog",
+      "date": "2026-12-17T00:00:00.000Z",
+      "text": ""
+    },
+    {
+      "id": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+      "title": "Workflow SDK now supports unlimited events per run",
+      "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-17T20:12:00.000Z",
+      "text": "Workflow SDK runs can now opt into the , which snapshots and restores run state instead of replaying the full event log. With snapshotting enabled, resumes stay fast as the log grows, and the default on Vercel no longer applies.QuickJS runtime25,000-event limit This fits runs that accumulate events without a natural end, like agents and chat sessions that process one message at a time, or workflows that poll in a loop. Durable execution engines have long limited how much history a single run can accumulate. On the default runtime, each resume replays the full event log. For a run that resumes after every event, the cumulative work of replaying that history grows quadratically.node:vm Once a run reaches the snapshot threshold, QuickJS saves its state when the run suspends and restores it on the next resume. It only needs to replay the events recorded since that snapshot. Work that splits naturally into independent units is still a good fit for .child workflows To enable QuickJS for new runs, add this environment variable to your Vercel project and redeploy: You can also by passing it to :choose the runtime per runstart() Runs already in progress keep the runtime they started on.Quic"
+    },
+    {
+      "id": "dae823db-3416-4c8e-96da-bfa521577c40",
+      "title": "Comparing Expo Simulators and BrowserStack: simulators for every change, real devices before release",
+      "url": "https://expo.dev/blog/simulators-for-every-change-real-devices-before-release",
+      "source": "Expo Blog",
+      "category": "React Native",
+      "kind": "blog",
+      "date": "2026-12-17T15:00:00.000Z",
+      "text": "Expo Simulators gives each coding agent its own cloud iOS Simulator or Android Emulator. BrowserStack covers real devices. Here is how teams split the work."
+    },
+    {
+      "id": "https://swmansion.com/blog/react-native-audio-api-developing-lock-free-real-time-c-audio-engine-1/",
+      "title": "React Native Audio API - Developing Lock-Free Real Time C++ Audio Engine",
+      "url": "https://swmansion.com/blog/react-native-audio-api-developing-lock-free-real-time-c-audio-engine-1/",
+      "source": "Software Mansion Blog",
+      "category": "React Native",
+      "kind": "blog",
+      "date": "2026-12-17T00:00:00.000Z",
+      "text": ""
+    },
+    {
+      "id": "https://socket.dev/blog/nodejs-json-parse-rce?utm_medium=feed",
+      "title": "Node.js Patches Critical Remote Code Execution Vulnerability in JSON.parse()",
+      "url": "https://socket.dev/blog/nodejs-json-parse-rce?utm_medium=feed",
+      "source": "Socket.dev Blog",
+      "category": "Diğer",
+      "kind": "security-blog",
+      "date": "2026-12-17T23:34:57.669Z",
+      "text": "The Node.js project today disclosed a critical vulnerability in JSON.parse() that allows unauthenticated remote attackers to crash applications and, under certain conditions, execute arbitrary code on servers. The vulnerability affects previous releases of Node.js 26, the runtime's newest LTS line. Tracked as CVE-2026-143945 with a CVSS score of 9.8, the vulnerability originates in V8, the JavaScript engine developed by Google and bundled with Node.js. Security researcher Tyler Nighswander reported the issue in collaboration with Claude and Anthropic Research. The disclosure comes just eight days after Node.js shipped its December security releases. Developers who updated to Node.js 26.15.0 last week will need to upgrade again. Vulnerability Affects Routine JSON Request Processing # The ubiquity of JSON parsing in server-side JavaScript makes the vulnerability a widespread security concern. Applications don't need to use an obscure API, experimental feature, or vulnerable npm package to be exposed. Malformed, deeply nested JSON can trigger a use-after-free vulnerability in V8's parser. Although the JavaScript application receives a SyntaxError, memory corruption has already occurre"
+    },
+    {
+      "id": "https://socket.dev/blog/socket-shield-partner-program?utm_medium=feed",
+      "title": "Introducing the Socket Shield Partner Program",
+      "url": "https://socket.dev/blog/socket-shield-partner-program?utm_medium=feed",
+      "source": "Socket.dev Blog",
+      "category": "Diğer",
+      "kind": "security-blog",
+      "date": "2026-12-17T16:56:19.901Z",
+      "text": "Today, we're launching the Socket Shield Partner Program to expand our channel network and help cybersecurity solution providers grow their software supply chain security practices. The program brings together approximately 15 strategic partners, eight of which provide national coverage, with GuidePoint Security as a flagship partner. As enterprises accelerate their adoption of AI coding tools, open source dependencies are entering codebases faster than security teams can review them. Attacks targeting package registries, developer tooling, and CI/CD infrastructure are creating demand for security capabilities that extend beyond traditional software composition analysis (SCA). We're expanding our channel network to meet that demand and equip partners with the technology, resources, and technical expertise to help customers secure their software supply chains. Building a Collaborative Channel Partner Network # The Socket Shield Partner Program creates opportunities for partners to collaborate directly with our teams, provide input on our product roadmap, shape joint go-to-market initiatives, and help us address the security challenges their customers face. Access to demo environment"
+    },
+    {
+      "id": "dev:5301465",
+      "title": "Add a queue to a CommonJS Express app without converting it to TypeScript",
+      "url": "https://dev.to/encore/add-a-queue-to-a-commonjs-express-app-without-converting-it-to-typescript-p86",
+      "link": "https://encore.dev/docs/guides/express-receipts",
+      "source": "DEV Community",
+      "category": "Node.js",
+      "kind": "community",
+      "date": "2026-12-18T08:59:16.000Z",
+      "text": "Your Express project has dozens of files that start with require(). You want to add a background job....",
+      "score": 25,
+      "comments": 0
+    }
+  ]
+}
