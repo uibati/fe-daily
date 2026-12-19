@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "id": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+      "title": "Holiday bundle: $10 for Pro and Token Pass",
+      "url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-18T21:35:00.000Z",
+      "text": "Eligible teams can get their first month of and for $10Vercel ProToken Pass. The offer includes: After the first month, the offer renews automatically at $25/month unless canceled. Additional usage, seats, and add-ons bill separately. Token credits only apply to eligible Token Pass models on AI Gateway. The offer runs from 1:30pm PST on December 18, 2026 through 11:59pm PST on January 3, 2027. Teams new to both Token Pass and Pro are eligible. . See the for details.Check your team's eligibility and get the bundleoffer terms and FAQs Read more Up to $100 in tokens through Token Pass $20 of monthly infrastructure credit usage on the Pro plan One eligible domain free for the first year"
+    },
+    {
+      "id": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+      "title": "Token Pass now starts at $5 for up to $100 in tokens",
+      "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-18T21:30:00.000Z",
+      "text": "is a monthly, per-team subscription for through . It now comes in two tiers, available on Hobby and Pro:Vercel Token Passfeatured open-weight modelsAI Gateway Token Pass works in any coding agent or app connected to AI Gateway, including , , , , and apps built with the . Every request served through Token Pass has .fxPiClineCommand CodeAI SDKZero Data Retention These tiers replace the previous Token Pass plan, which is no longer available to new customers. Existing subscribers keep their current plan at launch. or read the .Subscribe to Token PassToken Pass documentation Read more Up to $100 in monthly model usage, capped at 20% of your allowance per five-hour window (starting on your first request).Token Pass ($5/month): Up to $200 in monthly model usage with no five-hour cap.Token Pass Plus ($20/month):"
+    },
+    {
+      "id": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+      "title": "Run Android in Vercel Sandbox",
+      "url": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-18T00:00:00.000Z",
+      "text": "You can now run Android 16 in with a public image from Vercel Labs. Android runs natively on in , so you don’t need an emulator.Vercel Sandboxarm64 sandboxesiad1 The image uses to stream the phone’s screen to your browser, where you can control it with your mouse and keyboard.screen-relay It also includes (), so you or your agent can install apps, simulate taps and swipes, and take screenshots from the terminal.Android Debug Bridgeadb Each example runs to boot Android and start screen-relay. When the phone is ready, the command prints a viewer link () that you can open in Chrome, Edge, or Safari.android-upLIVE_URL Keep the link private. It contains an access token that lets anyone with the link view and control the phone. Your apps and files stay on the phone when you restart Android or stop and resume the sandbox. To erase them and start fresh, run inside the sandbox.android-up --wait --reset Learn more about .running Android in Vercel Sandbox Read more"
+    },
+    {
+      "id": "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
+      "title": "Observability Plus no longer counts cache writes as CDN Requests",
+      "url": "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-18T00:00:00.000Z",
+      "text": "To align with CDN billing, no longer counts ISR or Image Optimization cache writes as events:Observability PlusCDN Requests For Pro teams using Flat Rate CDN, these ISR Writes events remain included through January 19, 2027. Starting January 20, they will be billed separately through Observability Plus at $1.20 per million events. Any remaining monthly Pro credit applies. For teams not using Flat Rate CDN, ISR-event charges are unchanged. For most teams on Flat Rate CDN, the Observability Plus bill stays the same or goes down. Infrastructure charges are unchanged. or learn more about . You can also . Excluded projects stop generating billable Plus events and return to standard Observability, losing access to Plus features.Review your Observability usagetracked eventsexclude projects from Observability Plus Read more no longer count as billable Observability Plus events.Image Optimization cache writes now appear separately as events.ISR cache writesISR Writes"
+    },
+    {
+      "id": "https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts",
+      "title": "Timelines and audit logs for Vercel Alerts",
+      "url": "https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-18T00:00:00.000Z",
+      "text": "You can now follow an issue from start to resolution in .Vercel Alerts Each alert has a timeline, so you can see when an issue started, how long it took us to detect it, and when we published the alert. If Vercel Agent investigated the issue, you can also see when it finished. Expand or to see your monitor’s current notification destinations. On Enterprise, Audit Logs now record which destinations we targeted when we published the alert.Alert PublishedCritical Alert Published For example, if you’ve changed Slack channels since an incident, the timeline shows the channel you use today, while the audit log shows the one we targeted at the time. Neither confirms delivery. Instead of filtering your team’s entire audit log, you can now export a CSV for a single alert group. The CSV includes events from the past 90 days, such as when an investigation finished or an alert was resolved. Enterprise team members with access to the alert and audit log permissions can export the CSV using the download icon in the timeline or the .Vercel CLI Learn more about .Audit Logs Read more"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules",
+      "title": "Vercel Cron Jobs will migrate to Schedules",
+      "url": "https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-17T21:50:00.000Z",
+      "text": "Vercel Cron Jobs are becoming .Schedules With Schedules, you can set a timezone for each job and test changes in Preview or a custom environment before deploying to production. Each job has its own run history in the dashboard, and you can pause it or run it on demand without redeploying. You can also via SDK, CLI, or API.create Schedules dynamically Existing jobs will migrate automatically after June 30, 2027, once Schedules is generally available. Scheduled runs will continue uninterrupted, with no action required from you. You can continue defining jobs with the key in . Your existing route handlers and commands will work as before.cronsvercel.jsonGETvercel crons If you’d like to migrate early and try the , move each job from the array to in . Give it a name like and keep the same and .public betacronsschedulesvercel.jsondaily-digestpathschedule A schedule sends requests by default. Add so it calls your existing route handler the same way your Cron Job does:POST\"requestMethod\": \"GET\" The shows how to test your schedule and explains .migration guidehow start times vary by plan Schedules have the following rates and limits by plan: The current apply per team, per billing period. I"
+    },
+    {
+      "id": "48171e9d-17fd-4202-ac23-55bfc7ee2cef",
+      "title": "Building the Dreambase mobile app in a weekend with Expo and Supabase",
+      "url": "https://expo.dev/blog/dreambase-mobile-app-expo-supabase",
+      "source": "Expo Blog",
+      "category": "React Native",
+      "kind": "blog",
+      "date": "2026-12-18T16:45:22.000Z",
+      "text": "How Dreambase agentically built a mobile app in a weekend with Expo and Supabase, using Expo MCP, skills, and TestFlight to ship fast."
+    },
+    {
+      "id": "https://socket.dev/blog/vlad-kachur-securing-ai-development?utm_medium=feed",
+      "title": "Vlad Kachur Show: The Race to Secure AI-Powered Software Development",
+      "url": "https://socket.dev/blog/vlad-kachur-securing-ai-development?utm_medium=feed",
+      "source": "Socket.dev Blog",
+      "category": "Diğer",
+      "kind": "security-blog",
+      "date": "2026-12-18T14:54:26.900Z",
+      "text": "When a new AI coding tool comes along, security teams have to figure out whether they can trust it with their company’s source code, credentials, and internal systems. Attackers can start using it right away. Socket founder and CEO Feross Aboukhadijeh recently returned to The Vlad Kachur Show to talk about that head start and the pressure CISOs face to get the same tools into developers’ hands. Feross explains why so much of the conversation now centers on the developer’s laptop. Coding agents routinely pull in open source dependencies and can act on a developer’s behalf using their credentials. If an attacker tricks an agent into taking an action, security teams may struggle to answer a basic question. As Feross puts it, “Did the AI do it or did the human do it?” Meanwhile, AI is helping researchers uncover vulnerabilities faster than security teams can patch them. Feross likens running vulnerable software a few years ago to leaving your front door unlocked in a quiet neighborhood. You could go years without anyone trying the handle. Today, he says, someone’s likely to try it within the hour. Vlad also asks how Socket has kept moving quickly as the company has grown. Feross shares"
+    }
+  ]
+}
