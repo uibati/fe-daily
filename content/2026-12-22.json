@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "id": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
+      "title": "Vercel CI now supports Grok Origin repositories",
+      "url": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-21T22:50:00.000Z",
+      "text": "now supports projects connected to (formerly Cursor Origin) repositories.Vercel CIGrok Origin Once enabled, Vercel CI runs your configured tasks on pushes to Origin. Results appear as a Vercel CI check on commits and pull requests. Use Origin rulesets to require the check to pass before merging. Vercel CI is in beta. Learn more in the .Vercel CI documentation Read more"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
+      "title": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
+      "url": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-21T13:00:00.000Z",
+      "text": "tasks can now access AWS, Google Cloud, and Azure with short-lived tokens, so you no longer have to store cloud access keys as CI secrets.Vercel CIOIDC Tag a task with , , or . Before the task runs, Vercel CI exchanges its token for that cloud and writes credentials where the cloud's SDKs and CLIs already look: an AWS profile, Google Application Default Credentials, or an Azure federated token file.ci:oidc:awsci:oidc:gcpci:oidc:azure Each token lasts one hour and identifies your team, repository, branch, and task, so your cloud's trust settings decide which runs get access. For other services that accept OIDC, such as HashiCorp Vault or a package registry, tag the task and exchange for the audience you need.ci:oidc:tokenVERCEL_OIDC_TOKEN Read the to connect your cloud provider.documentation Read more"
+    },
+    {
+      "id": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
+      "title": "Debug request latency with vercel httpstat",
+      "url": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-21T07:00:00.000Z",
+      "text": "You can now check how quickly your deployment responds with the Vercel CLI and . With CLI or later, run this from a linked project directory:curl69.5.0 If the standalone tool isn’t installed, the CLI automatically uses . Its output shows the HTTP status code and elapsed times in seconds for DNS lookup, connection, TLS setup, first byte, and completion.httpstatcurl These timings are measured from the start of the request. Subtract from to see how long you waited for the first byte after establishing the secure connection.TLS readyFirst byte Request options passed after still require .--httpstat Learn more in the . documentationvercel httpstat Read more"
+    },
+    {
+      "id": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
+      "title": "BotID checks now include reason categories",
+      "url": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-21T07:00:00.000Z",
+      "text": "now returns reason categories to help you investigate suspected bot traffic and troubleshoot unexpected blocks. Categories include , , and . Reason categories are available on .Vercel BotIDPriority projectsChallengeFailedAutomationDetectedVerifiedBot You can access reason categories in: Upgrade to or later to read in your application:botid@1.5.17classificationCategory Use for blocking decisions and for logging and investigation.isBotclassificationCategory See the , or to use them.full list of reason categoriesupgrade your project to Priority Read more Read from the response.SDK:classificationCategorycheckBotId() Open a CDN request in to see its BotID checks, results, and reason categories.Logs:Logs Expand a BotID result in or to see its reason categories.Firewall dashboard:Bot ManagementTraffic by reason category.Observability query builder:Group and filter BotID checks"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime",
+      "title": "Vercel Schedules now supports the Container Runtime",
+      "url": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-21T00:00:00.000Z",
+      "text": "can now run commands directly in a container.Vercel Schedules You can schedule scripts and binaries written in any language without setting up an HTTP server. To define a static schedule in , specify the path to your Dockerfile, the command to run, and a cron expression.vercel.json Each time the schedule fires, the command runs inside the container and receives the schedule details through environment variables. Scheduled commands on the are in public beta on all plans.Container Runtime Read the to get started.Schedules documentation Read more"
+    },
+    {
+      "id": "https://vercel.com/changelog/chat-sdk-opentelemetry",
+      "title": "Chat SDK now supports OpenTelemetry",
+      "url": "https://vercel.com/changelog/chat-sdk-opentelemetry",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-21T00:00:00.000Z",
+      "text": "now supports opt-in OpenTelemetry traces and metrics to help you investigate slow bot responses and failed handlers.Chat SDK Spans cover webhook handling, event processing, handlers, locks, deduplication, and outgoing posts. Metrics track message counts, handler timings and errors, lock contention, and queue depth independently of trace sampling. Upgrade to or later and install . Add to your existing configuration. This example uses Slack and Vercel Connect:chat@4.49.0@opentelemetry/apitelemetryChat Chat SDK uses your app’s registered OpenTelemetry providers. Your app controls sampling, and where traces and metrics are exported. To send traces to Vercel Observability, in your Node.js app. This example uses Next.js’s . If you already call , reuse that registration:configure @vercel/otelinstrumentation.tsregisterOTel This example configures tracing only. To collect Chat SDK metrics, see the .integration guides Learn more in the .Chat SDK observability documentation Read more Enable telemetry Inspect and export telemetry With for your webhook route, open your project’s , select , and search for . Traces are available on all plans.Vercel Observability:Spanstracing enabledTracesspan.nam"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-schedules-sdk-is-now-available-in-python",
+      "title": "Vercel Schedules SDK is now available in Python",
+      "url": "https://vercel.com/changelog/vercel-schedules-sdk-is-now-available-in-python",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-21T00:00:00.000Z",
+      "text": "is now available in Python in public beta, allowing you to define static and dynamic schedules.Vercel Schedules SDK How you define a schedule determines what it can target: Use the decorator to run Python functions at regular intervals without setting up an HTTP endpoint. This example calls two functions from your app.@schedule Set the in to the module name, . When you deploy, we register both schedules.Python entrypointvercel.jsonschedules You can create, update, invoke, and delete schedules at runtime without redeploying your app. For example, your app can create a separate schedule for each customer in their own time zone. Each run sends a message to . Your can use the payload to delete records older than 30 days.scheduled-cleanupqueue consumer Read the to get started.Python SDK reference Read more deploy with your code and can run Python functions directly.Static schedules are created at runtime and always target a topic.Dynamic schedulesVercel Queues Static schedules Dynamic schedules"
+    },
+    {
+      "id": "https://swmansion.com/blog/shared-animation-backend-react-native-0-89/",
+      "title": "Why we built an animation layer into React Native",
+      "url": "https://swmansion.com/blog/shared-animation-backend-react-native-0-89/",
+      "source": "Software Mansion Blog",
+      "category": "React Native",
+      "kind": "blog",
+      "date": "2026-12-22T00:00:00.000Z",
+      "text": "The Shared Animation Backend is on by default in React Native 0.89. See what it changes for Animated and Reanimated, and why we built it with Meta."
+    },
+    {
+      "id": "https://socket.dev/blog/pymilvus-compromise?utm_medium=feed",
+      "title": "PyMilvus Supply Chain Attack Targets Cloud and AI Developer Credentials",
+      "url": "https://socket.dev/blog/pymilvus-compromise?utm_medium=feed",
+      "source": "Socket.dev Blog",
+      "category": "Diğer",
+      "kind": "security-blog",
+      "date": "2026-12-22T08:57:00.000Z",
+      "text": "Socket's Threat Research Team has identified a supply chain attack targeting PyMilvus, the official Python SDK for the Milvus vector database, developed by Zilliz. The compromised release introduces a credential stealer designed to collect cloud credentials, source control tokens, environment variables, shell histories, and authentication material for AI developer tools. Socket's AI Scanner detected the malicious release, pymilvus@3.0.6, in just 3 minutes and 30 seconds after its publication to the Python Package Index (PyPI) on December 22, 2026, at 07:24:24 UTC. The pymilvus package receives more than 800,000 weekly downloads and 3.3 million monthly downloads, according to PyPI download statistics. Milvus is a widely used open source vector database that powers AI applications, semantic search, recommendation systems, and retrieval-augmented generation (RAG) pipelines. The malicious code executes automatically when the package is imported, without requiring an installation hook or any interaction with the SDK's legitimate functionality. Among the attacker's targets are credentials and configuration files associated with Claude Code, OpenAI Codex, Gemini CLI, OpenCode, and OpenCla"
+    },
+    {
+      "id": "dev:5329028",
+      "title": "\"I Built an Operating System That Is Completely Useless 😂",
+      "url": "https://dev.to/pjdeveloper896/i-built-an-operating-system-that-is-completely-useless-4bo3",
+      "link": null,
+      "source": "DEV Community",
+      "category": "Next.js",
+      "kind": "community",
+      "date": "2026-12-21T13:08:59.000Z",
+      "text": "What if an operating system didn't help you become productive? What if its calculator gave you wrong...",
+      "score": 29,
+      "comments": 3
+    }
+  ]
+}
