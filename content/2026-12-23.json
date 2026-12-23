@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "id": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+      "title": "Updates to Vercel Agent Investigations in Observability Plus",
+      "url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-22T22:00:00.000Z",
+      "text": "For teams created on or after December 22, will no longer include 10 per billing cycle. Existing teams keep their current allowance and pricing.Observability PlusVercel Agent Investigations For new teams, applies from the first investigation, whether it runs automatically or or is started manually.standard Vercel Agent pricing With Observability Plus and Vercel Agent enabled, Vercel Agent automatically investigates alerts with an initial severity of High or above by default. In , you can choose which projects and alert severities trigger investigations or turn off altogether. You can also .Agent settingsrun investigations manuallyInvestigate Anomalies Read more"
+    },
+    {
+      "id": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+      "title": "Web Analytics custom events now support up to 64 properties",
+      "url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-22T16:26:00.000Z",
+      "text": "in Vercel now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). Custom eventsWeb Analytics Properties are the context an event records, such as the page section a click came from, the number of items in a cart, or the plan a signed-in user is on. Higher limits let a single event describe a richer interaction, instead of splitting that detail across several events or leaving it out. A custom event that exceeds its property limit is discarded rather than truncated. Each event's data is capped at 4,096 bytes (4 KB). Reporting custom events requires a Pro or Enterprise plan with Web Analytics enabled on the project. Learn more in the documentation.Web Analytics limits and pricing Read more"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown",
+      "title": "Vercel Sandbox deletion now waits for shutdown",
+      "url": "https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-22T11:51:00.000Z",
+      "text": "now waits for the current session to stop and release its attached resources, so you can remount a as soon as the delete request succeeds.Vercel SandboxVercel Drive Previously, the delete request could return while the session was still shutting down. Trying to mount the same drive on a new sandbox during that time could fail with .409 drive_attached Shutdown time now counts toward the delete request, just as it does for stop requests. No code changes or upgrades are required. Learn more about .deleting sandboxes Read more"
+    }
+  ]
+}
