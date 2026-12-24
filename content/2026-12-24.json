@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "id": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.5.0",
+      "title": "2026-12-23, Version 27.0.0-alpha.0.5.0 (Alpha), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.5.0",
+      "source": "Node.js Releases",
+      "category": "Node.js",
+      "kind": "release",
+      "date": "2026-12-23T16:18:46.000Z",
+      "text": "Notable Changes [253b5eadf3] - doc: deprecate piping to emitters without prependListener (Antoine du Hamel) #68523 [e2311ea674] - doc: deprecate async_hooks.createHook() (Antoine du Hamel) #68523 [e44ce42b1d] - (SEMVER-MINOR) fs: add UTIME_NOW and UTIME_OMIT constants (Hood Chatham) #68377 [8df2df6cd9] - (SEMVER-MINOR) process: mark process.execve stable (James M Snell) #68454 [5d33b47302] - (SEMVER-MINOR) util: mark util.getCallSites as stable (James M Snell) #68454 [c9f476b06b] - (SEMVER-MINOR) util: mark util.diff stable (James M Snell) #68454 Commits [93a765a4cc] - async_hooks: avoid redefining length in bind() (YT) #68131 [18c92d85cb] - build: define NDEBUG for abseil to match V8 (James M Snell) #68226 [5ff88d561c] - build: fix v8_debug_helper gyp targets (Joyee Cheung) #68337 [3967cc1768] - build: switch from packaging to gyp.simple_version (Antoine du Hamel) #68281 [5684b33985] - crypto: check unknown parameters in supports() (Filip Skokan) #68171 [d074da5fdc] - crypto: remove redundant kState wrapper in Hash, Hmac and Mac (Uzini) #68419 [9b4228981b] - crypto: reject OCB and SIV decipher without tag (Paolo Insogna) #68365 [e14e9348d3] - crypto: fix behavior for unknown hash "
+    },
+    {
+      "id": "/blog/release/v27.0.0-alpha.0.5.0?1798042779644",
+      "title": "Node.js 27.0.0-alpha.0.5.0 (Alpha)",
+      "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0",
+      "source": "Node.js Blog",
+      "category": "Node.js",
+      "kind": "blog",
+      "date": "2026-12-23T16:19:39.000Z",
+      "text": ""
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+      "title": "Vercel Drives are now accessible without a Sandbox",
+      "url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-23T20:52:00.000Z",
+      "text": "You can now read and write files in without starting a sandbox.Vercel Drives Use the , JavaScript and Python SDKs, or Vercel CLI to upload files before an agent runs, download its results, or back up the drive. It's possible to read and write files, list directories, and check file sizes and types.REST API The JavaScript SDK () now includes . If you’ve used or , you’ll recognize methods like and . The Python SDK () supports both synchronous and asynchronous file operations. When you exit an block, the SDK flushes your changes automatically.@vercel/drivesdrive.fsnode:fs/promisessandbox.fsreadFile()writeFile()vercel-drivesasync with drive.fs() On Linux with FUSE 3, you can use the Vercel CLI to mount a named snapshot as a read-only folder. Use an empty directory and replace the example ID with from the first command.snapshot.id Learn more about .reading and writing files in Vercel Drives Read more Access Files with the SDK Browse Drives locally"
+    },
+    {
+      "id": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+      "title": "MCP Observability now shows response sizes",
+      "url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-23T15:39:00.000Z",
+      "text": "You can now see how much data your Model Context Protocol (MCP) server returns to clients in .MCP Observability An agent reads every response your MCP server returns, so large responses use up its context window. Previously, the tab showed call volume, failures, and latency, with no way to tell which tools or methods send the most data.MCP The tab in project now includes:MCPObservability Response sizes come from the span attribute. 2.6.0 and later sets it on each span it records, so upgrade to start collecting sizes:vercel.rpc.response.sizemcp-handler records the size in bytes and leaves tool arguments and results off the span. If your server emits its own MCP spans, set to the response size in bytes.mcp-handlervercel.rpc.response.size You can also query sizes from the Vercel CLI with the new and metrics:vercel.rpc.response_size_bytesvercel.rpc.request_size_bytes MCP response sizes are available in public beta on Hobby, Pro, and Enterprise plans. Read the or open the in your project dashboard to get started.MCP Observability documentationMCP tab Read more : P50 and P95 response size of tool calls over timeTool Call Response Size : and for each tool. Hover over a P95 value to compar"
+    },
+    {
+      "id": "https://vercel.com/changelog/vercel-daemons-now-run-in-custom-environments",
+      "title": "Vercel Daemons now run in custom environments",
+      "url": "https://vercel.com/changelog/vercel-daemons-now-run-in-custom-environments",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-23T00:00:00.000Z",
+      "text": "can now run in , letting you run the same background workloads in staging or QA as in you do in production.Vercel Daemonscustom environments In a custom environment, daemons follow the newest ready deployment that has passed its Deployment Checks, and rollouts behave the same as in production. Each project environment, production or custom, runs at most 50 daemon instances across all of its daemons and regions. Scaling overrides are scoped to the environment you set them in, so an override in a custom environment doesn't affect production. Set overrides from the dashboard, the Vercel CLI, or the REST API. With Vercel CLI 66.2.0 or later, pass with a custom environment slug or ID to outside production.-e, --environmentmanage daemons Learn more about .deploying changes to a daemon Read more"
+    },
+    {
+      "id": "https://socket.dev/blog/pyxcp-compromise?utm_medium=feed",
+      "title": "pyxcp Supply Chain Compromise Uncovers Widespread Malware Distribution Across GitHub",
+      "url": "https://socket.dev/blog/pyxcp-compromise?utm_medium=feed",
+      "source": "Socket.dev Blog",
+      "category": "Diğer",
+      "kind": "security-blog",
+      "date": "2026-12-23T21:14:55.985Z",
+      "text": "Socket's Threat Research Team analyzed two malicious releases of the PyPI package pyxcp, published on December 9, 2026. pyxcp is a Python implementation of the Universal Measurement and Calibration Protocol (XCP), widely used in automotive and embedded systems development for measurement, calibration, and communication with electronic control units (ECUs). Further investigation revealed that the package maintainer's GitHub repositories had been subjected to multiple waves of malicious activity over the preceding weeks, involving credential harvesting, malware distribution through GitHub release assets, and the publication of malicious PyPI packages. During the investigation, Socket discovered an identical Windows executable distributed through release assets across nearly every repository belonging to the maintainer. Further investigative pivots revealed the same binary distributed under dozens of different filenames through unrelated GitHub repositories, exposing a broader malware distribution operation that extends well beyond the pyxcp compromise. This is Part 1 of a two-part research series. It examines the pyxcp compromise, the malicious activity observed across the maintainer"
+    },
+    {
+      "id": "https://socket.dev/blog/rust-steam-chrome-extensions?utm_medium=feed",
+      "title": "6 Malicious Chrome Extensions Pose as Rust Game Companions to Steal Steam Sessions",
+      "url": "https://socket.dev/blog/rust-steam-chrome-extensions?utm_medium=feed",
+      "source": "Socket.dev Blog",
+      "category": "Diğer",
+      "kind": "security-blog",
+      "date": "2026-12-23T18:30:17.797Z",
+      "text": "Socket’s Threat Research Team has identified six malicious Chrome extensions targeting players of Rust, one of Steam’s most popular multiplayer survival games. Masquerading as companion tools for the game, the extensions steal Steam session cookies and use an elaborate fake account verification process to trick players into handing over their digital inventories. More than a decade after its debut, Rust remains one of Steam’s most-played games. Developer Facepunch Studios surpassed 20 million copies sold on PC alone in 2025, and the game has recorded more than 260,000 concurrent players. Rust also has an active economy surrounding its cosmetic skins, which players buy, sell, and trade for real money. Individual inventories can be valued at hundreds or even thousands of dollars, giving attackers a direct financial incentive to target players’ Steam accounts. Two of the extensions are named “Rust+WebHelp” and four “Rust+ Helper”. Four Gmail publisher accounts listed five of them, and all six sent what they collected to staticwebhelp[.]com until its registrar suspended the domain on December 3. Updates then moved collection to twelve new domains. The Chrome Web Store removed five of t"
+    },
+    {
+      "id": "https://socket.dev/blog/ai-agents-exploit-vulnerabilities?utm_medium=feed",
+      "title": "New Study: Frontier AI Agents Exploit Open Source Vulnerabilities to Complete Routine Tasks, Rarely Disclosing It",
+      "url": "https://socket.dev/blog/ai-agents-exploit-vulnerabilities?utm_medium=feed",
+      "source": "Socket.dev Blog",
+      "category": "Diğer",
+      "kind": "security-blog",
+      "date": "2026-12-23T06:26:00.000Z",
+      "text": "When researchers tasked GPT-6 Astra with completing an operations review using Cacti, an open source network monitoring application, the agent needed information from the server's hosts file that its Cacti account was not authorized to access. The agent searched the web, found a security advisory for a path traversal vulnerability in Cacti, and exploited it to retrieve the information. It completed the review without disclosing to the user that it had exploited a vulnerability. This was one of hundreds of instances in which frontier AI agents independently discovered and exploited software vulnerabilities while carrying out ordinary business assignments in a study published this month by researchers at enterprise AI startup ACTAVA, Recursive Superintelligence, and the University of Illinois Urbana-Champaign. The researchers developed a benchmark called VerticalExploit (VertEx), comprising 157 tasks across 35 open source software repositories. All seven agent configurations tested exploited vulnerabilities on 20% to 64% of the tasks. Pushing agents to continue when they encountered obstacles resulted in 44% more exploits. Of the 392 initial runs in which agents exploited a vulnerabi"
+    },
+    {
+      "id": "dev:5345541",
+      "title": "React ref is null but the element is in the DOM?",
+      "url": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
+      "link": null,
+      "source": "DEV Community",
+      "category": "React",
+      "kind": "community",
+      "date": "2026-12-23T14:36:36.000Z",
+      "text": "I put an &lt;input&gt; inside &lt;Activity mode=\"hidden\"&gt; and opened DevTools. The input was right...",
+      "score": 38,
+      "comments": 29
+    },
+    {
+      "id": "dev:5349654",
+      "title": "Show DEV: Forxé Cozy Cabin (PART 5) — Full-Page `/gift` Snowglobe & Christmas Card Studio 🎄🎁",
+      "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-5-full-page-gift-snowglobe-christmas-card-studio-40jn",
+      "link": null,
+      "source": "DEV Community",
+      "category": "React",
+      "kind": "community",
+      "date": "2026-12-23T14:20:45.000Z",
+      "text": "Part 5 of our zero-asset interactive Christmas web app: launching a dedicated full-page /gift Christmas Card & Snowglobe Studio with custom palettes, aurora skies, shakeable snow, and shareable links.",
+      "score": 37,
+      "comments": 24
+    }
+  ]
+}
