@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "id": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+      "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+      "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-24T19:00:00.000Z",
+      "text": "from Z.ai is now available on . It runs as , Z.ai's flagship coding and agentic model built on its Loop Transformer architecture.GLM 5.4Vercel Token Passzai/glm-5.4 GLM 5.4 takes text and image input and returns text, with a 1M token context window and up to 128K output tokens on Z.ai's API. It supports tool calling, structured output, and context caching, with always-on reasoning across , , and effort levels.lowhighmax Select in any coding agent or app connected to , or run to connect.zai/glm-5.4vercel ai-gateway setupVercel AI Gateway Both Token Pass plans include GLM 5.4: Learn more in the . Token Pass documentation Read more ($5/team/month) includes $75/month of tokens if all used on GLM 5.4 and paces usage within a 5-hour window capped at 20% of the monthly allowance. Token Pass ($20/team/month) includes $150/month of tokens if all used on GLM 5.4, doubles included usage per model, and drops the 5-hour limit. Zero data retention is on by default for every featured modelToken Pass Plus"
+    },
+    {
+      "id": "https://vercel.com/blog/nitro-v3-on-vercel",
+      "title": "Nitro v3 on Vercel",
+      "url": "https://vercel.com/blog/nitro-v3-on-vercel",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-24T07:00:00.000Z",
+      "text": "Nitro v3 is , and already in production at Vercel. stable Nitro is an open source server framework for APIs, web apps, and agents. v3 is a full rewrite built on standard Web APIs, with a smaller core and faster builds than v2. You can write a standalone Nitro server or use an existing app as its entry point, then deploy to Vercel or other platforms. We’re running Workflow Server, the backend for Vercel’s , on Nitro v3 at about 500 million requests a day.Workflow SDK Workflow Server has 120 API routes for REST requests, streams, and WebSocket connections. We wanted a lighter server for that workload. Our request handlers already used the standard and APIs that Nitro supports, so we moved them to Nitro, keeping the existing business logic and middleware. An adapter preserved request tracing and HTTP method behavior, including automatic and responses.RequestResponseHEADOPTIONS We compared production traffic before and after the migration, including more than 1.4 billion requests on Nitro. We analyzed REST, streaming, and WebSocket traffic separately to account for changes in traffic mix after the rollout. Here are the results: Peak memory use also fell 6% on prewarmed compute and 8% o"
+    },
+    {
+      "id": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+      "title": "Building vgpu, a WebGPU library designed by and for agents",
+      "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-24T07:00:00.000Z",
+      "text": "A shader can compile and run successfully while producing the wrong image. It might draw a gradient backwards or place a reflection a few degrees off, with no error message to help a coding agent find the problem. When we started using agents to build shaders for , someone on our team had to run each version locally, take a screenshot, and send it back with notes. We wanted our agents to be able to render and inspect the results themselves, including in sandboxes without a GPU.vercel.com So we built , an open-source TypeScript library for WebGPU with the same rendering API in the browser and Node.js. Agents can render shaders from a script, inspect the resulting images, and test their pixel values. On Linux, a CPU renderer makes this possible without a GPU. vgpu We use vgpu for shaders on and maintain it as a project. vercel.comVercel Labs Building vgpu for agents meant two things: We’ll start with a gradient and check a known color value after rendering. Then we’ll use the prism to show how an agent can isolate visual mistakes and test the calculations behind them. In Node.js, vgpu uses , Chrome’s WebGPU implementation, to render an image without opening a browser. A script can re"
+    },
+    {
+      "id": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+      "title": "Monitor delivery health for Vercel Drains",
+      "url": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+      "source": "Vercel Blog",
+      "category": "Next.js",
+      "kind": "blog",
+      "date": "2026-12-24T05:00:00.000Z",
+      "text": "now show a live status for each drain based on its deliveries in the last 24 hours.Drains settings In the dashboard, each drain now has its own details page, with the drain’s configuration, its recent changes, and charts showing delivery volume and failure rate for up to the last 7 days. Drain statuses are also available via CLI with . You or your agent can see and analyze deliveries across all your drains by querying the same data as the dashboard charts with and :vercel drains listvercel metricsvercel.drain_delivery Drain status and delivery data is available to all Pro and Enterprise teams. Observability Plus is not required. Learn more in the .Drains documentation Read more"
+    },
+    {
+      "id": "hn:51041036",
+      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "url": "https://news.ycombinator.com/item?id=51041036",
+      "link": "https://github.com/margelo/nitro-ui",
+      "source": "Hacker News",
+      "category": "React",
+      "kind": "community",
+      "date": "2026-12-24T18:29:22.000Z",
+      "text": "",
+      "score": 61,
+      "comments": 41
+    }
+  ]
+}
