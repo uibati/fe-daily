@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "id": "dev:5374064",
+      "title": "If One API Request Takes 120ms, How Can a Server Handle 1,000 Requests per Second?",
+      "url": "https://dev.to/taqui/if-one-api-request-takes-120ms-how-can-a-server-handle-1000-requests-per-second-48gl",
+      "link": null,
+      "source": "DEV Community",
+      "category": "Node.js",
+      "kind": "community",
+      "date": "2026-12-26T06:15:48.000Z",
+      "text": "So these days, I'm going a bit deeper into backend engineering and system design. And while learning...",
+      "score": 20,
+      "comments": 4
+    }
+  ]
+}
