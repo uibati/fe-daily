@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-27",
+  "items": [
+    {
+      "id": "dev:5375539",
+      "title": "Show DEV: Forxé Cozy Cabin (PART 7) — Schrödinger's Secret Santa Quantum Gift Box 🎄🎁",
+      "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-7-schrodingers-secret-santa-quantum-gift-box-1835",
+      "link": null,
+      "source": "DEV Community",
+      "category": "React",
+      "kind": "community",
+      "date": "2026-12-26T09:42:31.000Z",
+      "text": "Part 7 of our zero-asset interactive Christmas web app: adding Schrödinger's Secret Santa — an interactive wrapped SVG gift box with drag-to-unwrap ribbon, 4 quantum surprises, and a Re-Wrap Box loop.",
+      "score": 42,
+      "comments": 11
+    }
+  ]
+}
