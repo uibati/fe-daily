@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "id": "https://tkdodo.eu/blog/2026-in-review",
+      "title": "2026 in Review",
+      "url": "https://tkdodo.eu/blog/2026-in-review",
+      "source": "TkDodo",
+      "category": "React",
+      "kind": "blog",
+      "date": "2026-12-27T00:00:00.000Z",
+      "text": "A retrospective on what has happened for me in 2026"
+    },
+    {
+      "id": "dev:5385349",
+      "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+      "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+      "link": null,
+      "source": "DEV Community",
+      "category": "Node.js",
+      "kind": "community",
+      "date": "2026-12-27T14:09:43.000Z",
+      "text": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...",
+      "score": 83,
+      "comments": 34
+    }
+  ]
+}
