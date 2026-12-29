@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "id": "dev:5315336",
+      "title": "Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)",
+      "url": "https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3",
+      "link": null,
+      "source": "DEV Community",
+      "category": "React",
+      "kind": "community",
+      "date": "2026-12-28T02:56:27.000Z",
+      "text": "You already know the core React primitives: local state, memo(), and TanStack Query for server state....",
+      "score": 22,
+      "comments": 14
+    },
+    {
+      "id": "dev:5391681",
+      "title": "My SQL Query Took 121ms. Why Did Node.js Take 1,465ms?",
+      "url": "https://dev.to/taqui/my-sql-query-took-121ms-why-did-nodejs-take-1465ms-23l9",
+      "link": null,
+      "source": "DEV Community",
+      "category": "Node.js",
+      "kind": "community",
+      "date": "2026-12-28T07:01:39.000Z",
+      "text": "So in my last article, I used a 120ms timer to explain how a server can handle 1,000 requests per...",
+      "score": 22,
+      "comments": 18
+    }
+  ]
+}
