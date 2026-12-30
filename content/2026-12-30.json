@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "id": "dev:5403479",
+      "title": "try/catch Not Catching Async Errors? You Hung Up Too Soon",
+      "url": "https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d",
+      "link": "https://shubhra.dev/tutorials/try-catch-not-catching-async-errors",
+      "source": "DEV Community",
+      "category": "Node.js",
+      "kind": "community",
+      "date": "2026-12-29T14:34:14.000Z",
+      "text": "Your try/catch is right there, looking very responsible. The async error walks straight past it, the...",
+      "score": 39,
+      "comments": 26
+    }
+  ]
+}
