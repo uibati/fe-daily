@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "id": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.6.0",
+      "title": "2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.6.0",
+      "source": "Node.js Releases",
+      "category": "Node.js",
+      "kind": "release",
+      "date": "2026-12-30T13:59:28.000Z",
+      "text": "Notable Changes [2b9bf689a1] - (SEMVER-MINOR) buffer: add rapidHash and sipHash variants (James M Snell) #68538 [32820282aa] - (SEMVER-MINOR) doc: mark URLPattern stable (James M Snell) #68555 [acd8569dad] - (SEMVER-MINOR) lib: add File API support (Aviv Keller) #67277 [31285252fe] - (SEMVER-MINOR) lib: graduate global navigator to stable (James M Snell) #68555 [6f83107d0e] - (SEMVER-MINOR) sqlite: add SQLITE_LIMIT_CTES to limits config (René) #68378 Commits [88c697465d] - assert: fix loose deepEqual array comparison against null (Yaroslav Chuhai) #68423 [6dbedc89cf] - assert: avoid excess float array comparisons (Alejandro Huy Trà) #67357 [e71e7e7180] - assert,util: fix partialDeepStrictEqual on sparse arrays (Harshit Singh) #68526 [48e5a68a77] - assert,util: fix two-element Set comparisons (Daeyeon Jeong) #68443 [537cd5a857] - async_hooks: avoid AsyncResource for snapshots without hooks (Robert Nagy) #68552 [2b9bf689a1] - (SEMVER-MINOR) buffer: add rapidHash and sipHash variants (James M Snell) #68538 [856c4886b9] - build: enable 64-bit deflate optimizations on x64 (Daniel Lockyer) #68535 [d4a4688ce1] - child_process: copy index keys of host objects in advanced IPC (Yohannes Dest"
+    },
+    {
+      "id": "/blog/release/v27.0.0-alpha.0.6.0?1798639215949",
+      "title": "Node.js 27.0.0-alpha.0.6.0 (Alpha)",
+      "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.6.0",
+      "source": "Node.js Blog",
+      "category": "Node.js",
+      "kind": "blog",
+      "date": "2026-12-30T14:00:15.000Z",
+      "text": ""
+    },
+    {
+      "id": "dev:5421351",
+      "title": "Stop Fighting React Re-Renders: The State Colocation & Composition Playbook",
+      "url": "https://dev.to/startupcafe/stop-fighting-react-re-renders-the-state-colocation-composition-playbook-5eno",
+      "link": null,
+      "source": "DEV Community",
+      "category": "React",
+      "kind": "community",
+      "date": "2026-12-31T06:02:28.000Z",
+      "text": "Why wrapping everything in React.memo() and useCallback() is a losing battle—and 4 architectural patterns that eliminate wasted re-renders cleanly.",
+      "score": 27,
+      "comments": 4
+    }
+  ]
+}
