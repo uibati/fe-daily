@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "id": "dev:5422409",
+      "title": "LocalWriteAgent-MCP Part 4: Full-Screen TUI, Clickable Confirmations & Hot-Reset Keys",
+      "url": "https://dev.to/necoz/localwriteagent-mcp-part-4-full-screen-tui-clickable-confirmations-hot-reset-keys-55m6",
+      "link": null,
+      "source": "DEV Community",
+      "category": "Node.js",
+      "kind": "community",
+      "date": "2026-12-31T12:48:06.000Z",
+      "text": "Following Part 3, @obsidianstudio left a sharp security review in the comments pointing out three...",
+      "score": 41,
+      "comments": 5
+    },
+    {
+      "id": "dev:5424744",
+      "title": "LocalWriteAgent-MCP Part 4: Full-Screen TUI, Clickable Confirmations & Hot-Reset Keys",
+      "url": "https://dev.to/startupcafe/localwriteagent-mcp-part-4-full-screen-tui-clickable-confirmations-hot-reset-keys-3m5k",
+      "link": null,
+      "source": "DEV Community",
+      "category": "Node.js",
+      "kind": "community",
+      "date": "2026-12-31T13:26:57.000Z",
+      "text": "Following Part 3, @obsidianstudio left a sharp security review in the comments pointing out three...",
+      "score": 22,
+      "comments": 2
+    }
+  ]
+}
